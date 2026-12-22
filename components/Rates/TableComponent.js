@@ -32,9 +32,9 @@ const TableComponent = ({ type, typeOfStay, standard }) => {
                 {index !== 0 ? tAcc("moreBedroom") : tAcc("bedroom")}
               </td>
               <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4 whitespace-nowrap">{touristPrice} Kč</td>
-              {standard[index] !== undefined ? (
-                <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4 whitespace-nowrap">{standard[index]} Kč</td>
-              ) : null}
+              <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4 whitespace-nowrap">
+                {standard[index] !== undefined ? `${standard[index]} Kč` : "–"}
+              </td>
             </tr>
           ))}
         </tbody>
