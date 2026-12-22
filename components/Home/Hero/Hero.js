@@ -23,7 +23,7 @@ const Hero = () => {
           className="mt-4 rounded-2xl h-full w-full animate-in fade-in duration-700 motion-reduce:animate-none"
           alt={tGallery("buildingAlt")}
           priority={true}
-          sizes="(min-width: 640px) 1957px, 100vw"
+          sizes="(min-width: 640px) 577px, calc(100vw - 4rem)"
           quality={90}
         />
       </div>
