@@ -3,7 +3,6 @@ import { CardImage } from "@/public/images/getImages";
 
 import Title from "./Title";
 import DatePick from "./DatePick";
-import { MotionDiv } from "@/components/Other/MotionComponents";
 
 const Hero = () => {
   return (
@@ -15,21 +14,15 @@ const Hero = () => {
       </div>
 
       {/* Right side */}
-      <MotionDiv
-        initial={{ opacity: 0, y: 0 }}
-        animate={{ opacity: 1, y: 0 }}
-        whileInView={{ opacity: 1, scale: 1 }}
-        transition={{ delay: 0.75, ease: "easeInOut" }}
-        viewport={{ amount: 0 }}
-        className="w-full max-w-[609px] p-4"
-      >
+      <div className="w-full max-w-[609px] p-4">
         <Image
           src={CardImage}
           className="mt-4 rounded-2xl h-full w-full "
           alt="City Image"
           priority={true}
+          sizes="(min-width: 640px) 577px, calc(100vw - 4rem)"
         />
-      </MotionDiv>
+      </div>
     </div>
   );
 };

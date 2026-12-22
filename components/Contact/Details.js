@@ -1,5 +1,6 @@
 import { useTranslations } from "next-intl";
 import { LocationIcon, PhoneIcon, SMSIcon } from "@/public/vectors/getIcons";
+import { emailHref, phoneHref } from "@/data/ContactData";
 
 const ContactDetails = () => {
   const tContact = useTranslations("Contact");
@@ -20,9 +21,12 @@ const ContactDetails = () => {
           </div>
           <div className="flex justify-center gap-2">
             <PhoneIcon className="w-5 h-5 text-[#253871]" />
-            <p className="text-neutral-500 text-base font-normal leading-relaxed">
+            <a
+              href={phoneHref}
+              className="text-neutral-500 text-base font-normal leading-relaxed hover:underline"
+            >
               {tContact("telephone")}
-            </p>
+            </a>
           </div>
         </div>
 
@@ -32,9 +36,12 @@ const ContactDetails = () => {
           </h2>
           <div className="flex justify-center gap-2">
             <SMSIcon className="w-5 h-5 text-[#253871]" />
-            <p className="text-neutral-500 text-base font-normal leading-relaxed">
+            <a
+              href={emailHref}
+              className="text-neutral-500 text-base font-normal leading-relaxed hover:underline"
+            >
               {tContact("primaryEmail")}
-            </p>
+            </a>
           </div>
           <div className="flex justify-center gap-2">
             {/*

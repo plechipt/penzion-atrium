@@ -8,13 +8,14 @@ const ImageEffect = ({
   imgClass,
   iconClass,
   iconDivClass,
+  sizes = "100vw",
 }) => {
   return (
     <div className={divClass}>
       <Image
         width="0"
         height="0"
-        sizes="100vw"
+        sizes={sizes}
         src={img}
         alt={imgAlt}
         className={imgClass}

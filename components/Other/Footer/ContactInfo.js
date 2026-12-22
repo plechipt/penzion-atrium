@@ -1,5 +1,6 @@
 import { useTranslations } from "next-intl";
 import { LocationIcon, PhoneIcon } from "@/public/vectors/getIcons";
+import { phoneHref } from "@/data/ContactData";
 
 const ContactInfo = () => {
   const tContact = useTranslations("Contact");
@@ -16,9 +17,12 @@ const ContactInfo = () => {
       </div>
       <div className="flex items-center gap-2">
         <PhoneIcon className="w-5 h-5 text-[#fff]" />
-        <p className="text-white text-base font-normal leading-relaxed">
+        <a
+          href={phoneHref}
+          className="text-white text-base font-normal leading-relaxed hover:underline"
+        >
           {tContact("telephone")}
-        </p>
+        </a>
       </div>
     </div>
   );

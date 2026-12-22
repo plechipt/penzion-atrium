@@ -39,6 +39,7 @@ const NumberOfPeople = ({
       <div className={divClass}>
         {/*<p className="text-2xl font-bold text-indigo-900">{dropdownValue}</p>*/}
         <Dropdown
+          label={tAcc("peopleLabel")}
           options={peopleOptions}
           value={numberOfPeople}
           onChange={(value) => handleOnChange(value)}

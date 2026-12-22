@@ -1,7 +1,7 @@
 import "./globals.css";
 
 
-import { redirect } from "next/navigation";
+import { notFound } from "next/navigation";
 import { Urbanist } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
@@ -20,16 +20,18 @@ const urbanist = Urbanist({
 });
 
 export const metadata = {
-  title: "Penzion Atrium Trutnov",
-  description:
-    "Náš penzion poskytuje výhodné a cenově dostupné ubytování v blízkosti historického centra Trutnov. Zajišťujeme pohodlí a snadný přístup ke všem zajímavostem, které město nabízí.",
+  metadataBase: new URL("https://www.penziontrutnov.cz"),
+  title: {
+    default: "Penzion Atrium Trutnov",
+    template: "%s | Penzion Atrium Trutnov",
+  },
 };
 
 export default async function RootLayout({ children, params }) {
   const { locale } = await params;
 
   if (!hasLocale(routing.locales, locale)) {
-    redirect("/");
+    notFound();
   }
 
   return (

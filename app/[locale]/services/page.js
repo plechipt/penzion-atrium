@@ -4,6 +4,10 @@ import MealsComponent from "@/components/Services/Meals/Meals";
 import { MotionH1, MotionDiv } from "@/components/Other/MotionComponents";
 
 import { useTranslations } from "next-intl";
+import { pageMetadata } from "@/utils/pageMetadata";
+
+export const generateMetadata = ({ params }) =>
+  pageMetadata(params, "services", "/services");
 
 const Page = () => {
   const tServices = useTranslations("Services");

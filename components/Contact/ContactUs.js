@@ -4,6 +4,7 @@ import Details from "./Details";
 import LeftSide from "./LeftSide";
 import RightSide from "./RightSide";
 import GoogleMaps from "./GoogleMaps";
+import ContactActions from "./ContactActions";
 
 const ContactUs = () => {
   const tContact = useTranslations("Contact");
@@ -13,6 +14,8 @@ const ContactUs = () => {
       <h1 className="md:text-5xl text-4xl font-bold mb-8 lg:mb-10 text-center">
         {tContact("title")}
       </h1>
+
+      <ContactActions />
 
       <div className="flex flex-col-reverse gap-8 lg:flex-row justify-center mb-20 items-stretch">
         {/* Left side with Google Map */}

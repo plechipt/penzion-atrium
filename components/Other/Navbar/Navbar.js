@@ -26,6 +26,8 @@ const Navbar = () => {
           gallery: tNavbar("gallery"),
           contact: tNavbar("contact"),
           bookNow: tNavbar("bookNow"),
+          openMenu: tNavbar("openMenu"),
+          closeMenu: tNavbar("closeMenu"),
         }}
       />
 

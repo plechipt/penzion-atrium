@@ -1,6 +1,10 @@
 import { useTranslations } from "next-intl";
 import Table from "@/components/Rates/Table";
 import { NextIntlClientProvider } from "next-intl";
+import { pageMetadata } from "@/utils/pageMetadata";
+
+export const generateMetadata = ({ params }) =>
+  pageMetadata(params, "rates", "/rates");
 
 export default function Page() {
   const tRates = useTranslations("Rates");

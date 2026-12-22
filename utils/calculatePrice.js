@@ -24,8 +24,6 @@ export const calculatePrice = (
       throw new Error("Invalid number of people for group stay");
     }
 
-    console.log(groupPrice);
-
     return groupPrice;
   }
 

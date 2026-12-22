@@ -1,5 +1,9 @@
 import { useTranslations } from "next-intl";
 import Gallery from "@/components/Gallery/Gallery";
+import { pageMetadata } from "@/utils/pageMetadata";
+
+export const generateMetadata = ({ params }) =>
+  pageMetadata(params, "gallery", "/gallery");
 
 const Page = () => {
   const tGallery = useTranslations("Gallery");

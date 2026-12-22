@@ -4,6 +4,10 @@ import Information from "@/components/Accommodation/Information";
 import ResponsiveFloor from "@/components/Accommodation/ResponsiveFloor/ResponsiveFloor";
 
 import { NextIntlClientProvider } from "next-intl";
+import { pageMetadata } from "@/utils/pageMetadata";
+
+export const generateMetadata = ({ params }) =>
+  pageMetadata(params, "accommodation", "/accommodation");
 
 export default function Page() {
   return (

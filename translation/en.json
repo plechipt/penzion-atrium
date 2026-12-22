@@ -1,4 +1,34 @@
 {
+  "Metadata": {
+    "home": {
+      "title": "Penzion Atrium Trutnov – accommodation in Trutnov",
+      "description": "Comfortable and affordable accommodation near the historical centre of Trutnov. Free parking and Wi-Fi, a garden and group discounts."
+    },
+    "rates": {
+      "title": "Room rates",
+      "description": "Prices for short-term, medium-term, long-term and group stays at Penzion Atrium in Trutnov, Czech Republic."
+    },
+    "accommodation": {
+      "title": "Rooms and price calculator",
+      "description": "Tourist and Standard rooms at Penzion Atrium. Choose the number of beds and length of stay to see the price."
+    },
+    "services": {
+      "title": "Services and meals",
+      "description": "Meals for groups, equipped kitchens, a sports centre next door and ski resorts close to Trutnov."
+    },
+    "surroundings": {
+      "title": "Trips around Trutnov",
+      "description": "Places to visit from Penzion Atrium: the Krkonoše Mountains, Adršpach-Teplice rocks, Kuks, ZOO Dvůr Králové and Dolce Pond."
+    },
+    "gallery": {
+      "title": "Photo gallery",
+      "description": "See the rooms, kitchens, bathrooms and surroundings of Penzion Atrium in Trutnov."
+    },
+    "contact": {
+      "title": "Contact and booking",
+      "description": "Book a room at Penzion Atrium, Žižkova 504, Trutnov. Phone (+420) 731 415 455, ubytovani@penziontrutnov.cz."
+    }
+  },
   "General": {
     "tourist": "Tourist",
     "contactInfo": "Contact",
@@ -17,7 +47,9 @@
     "surroundings": "Surroundings",
     "gallery": "Gallery",
     "contact": "Contact",
-    "bookNow": "Book Now"
+    "bookNow": "Book Now",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
   },
 
   "Home": {
@@ -69,6 +101,9 @@
     "tvPrice": "50 Kč/day",
 
     "chooseRoomTitle": "Choose a room",
+    "peopleLabel": "Number of beds or people",
+    "stayLabel": "Length of stay",
+    "daysLabel": "Number of days",
     "groundFloor": "ground floor - 28 beds, meeting room and kitchen - wheelchair accessible",
     "firstFloor": "first floor - 27 beds",
     "daysText": "day",
@@ -133,19 +168,29 @@
     "krkonoseTitle": "The Krkonoše Mountains National Park",
     "krkonoseDescription": "Krkonoše Mountains National Park, located near Trutnov, is a natural wonderland. Explore its pristine landscapes, hike through lush forests, and marvel at its unique wildlife. With Trutnov as your starting point, access to this national park is easy, offering endless opportunities for outdoor enthusiasts.",
     "adrspachTitle": "Adršpach-Teplice rocks",
-    "adrspachDescription": "These unique sandstone rock formations are located just a short drive from Trutnov. They offer a fantastic hiking experience with dramatic landscapes. Include information on the best hiking routes and entrance fees.",
+    "adrspachDescription": "These unique sandstone rock formations are located just a short drive from Trutnov. They offer a fantastic hiking experience with dramatic landscapes. You can find current opening times and entrance fees on the official website.",
     "kuksTitle": "Kuks",
-    "kuksDescription": "Kuks is famous for its historic Baroque hospital founded by Count František Antonín Špork. Explain the hospital's history, its stunning sculptures by Matyáš Braun, and any guided tours available.",
+    "kuksDescription": "Kuks is famous for its historic Baroque hospital founded by Count František Antonín Špork. Admire the stunning sculptures by Matyáš Braun and discover the history of the whole complex.",
     "zooTitle": "ZOO Dvůr Králové",
     "zooDescription": "ZOO Dvůr Králové is a renowned zoological garden located near Trutnov, Czech Republic. It is one of the largest and most respected zoos in Europe, known for its conservation efforts and breeding programs for endangered species. Visitors can explore diverse habitats and see a wide range of animals, including elephants, rhinoceroses, giraffes, and big cats. The zoo's mission is to promote wildlife conservation and educate visitors about the importance of protecting endangered species.",
     "dolceTitle": "Dolce Pond",
-    "dolceDescription": "Dolce Pond is a peaceful and scenic spot near Trutnov, Czech Republic. It's a great place for nature lovers to enjoy activities like fishing, boating, and picnicking. Surrounded by beautiful forests, it's the perfect location to relax and connect with nature.. Is this how you imagined it? I can simplify the text so it can be more human"
+    "dolceDescription": "Dolce Pond is a peaceful and scenic spot near Trutnov, Czech Republic. It's a great place for nature lovers to enjoy activities like fishing, boating, and picnicking. Surrounded by beautiful forests, it's the perfect location to relax and connect with nature."
   },
   "Gallery": {
     "title": "Gallery",
     "rooms": "Rooms",
     "kitchen": "Kitchen",
-    "exterior": "Exterior"
+    "exterior": "Exterior",
+    "roomAlt": "{beds}-bed room",
+    "lowerKitchenAlt": "Kitchen with sink and fridge",
+    "upperKitchenAlt": "Kitchen with dining table",
+    "frontAlt": "Entrance to the guesthouse",
+    "buildingAlt": "Guesthouse building",
+    "gardenAlt": "Garden with benches",
+    "gateAlt": "Gate with the guesthouse sign",
+    "close": "Close",
+    "previous": "Previous photo",
+    "next": "Next photo"
   },
   "Contact": {
     "title": "Contact Us",
@@ -160,10 +205,19 @@
     "messagePlaceholder": "Your message...",
     "calculatePrice": "Calculate the price",
     "send": "Send",
+    "bookingHint": "To book a room, call us or send us an email.",
+    "call": "Call us",
+    "writeEmail": "Send an email",
 
     "location": "541 01 - Trutnov, Žižkova 504",
     "telephone": "tel.: (+420) 731 415 455",
     "primaryEmail": "ubytovani@penziontrutnov.cz"
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "text": "This page doesn't exist or has been moved.",
+    "home": "Go to the home page",
+    "contact": "Contact"
   },
   "Success": {
     "success": "Success!",

@@ -1,5 +1,6 @@
 import { SMSIcon } from "@/public/vectors/getIcons";
 import { useTranslations } from "next-intl";
+import { emailHref } from "@/data/ContactData";
 
 const ContactRightSide = () => {
   const tContact = useTranslations("Contact");
@@ -13,9 +14,12 @@ const ContactRightSide = () => {
       <div className="space-y-2">
         <div className="flex items-center gap-2">
           <SMSIcon className="w-5 h-5 text-[#253871]" />
-          <p className="text-neutral-500 text-base font-normal leading-relaxed">
+          <a
+            href={emailHref}
+            className="text-neutral-500 text-base font-normal leading-relaxed hover:underline"
+          >
             {tContact("primaryEmail")}
-          </p>
+          </a>
         </div>
         {/*
         <div className="flex items-center gap-2">

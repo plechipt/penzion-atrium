@@ -1,4 +1,34 @@
 {
+  "Metadata": {
+    "home": {
+      "title": "Penzion Atrium Trutnov – ubytování v Trutnově",
+      "description": "Výhodné a cenově dostupné ubytování v blízkosti historického centra Trutnova. Parkování a Wi-Fi zdarma, zahrada a slevy pro skupiny."
+    },
+    "rates": {
+      "title": "Ceník ubytování",
+      "description": "Ceny krátkodobého, střednědobého, dlouhodobého i skupinového pobytu v Penzionu Atrium v Trutnově."
+    },
+    "accommodation": {
+      "title": "Pokoje a kalkulačka ceny",
+      "description": "Pokoje Turist a Standard v Penzionu Atrium. Vyberte počet lůžek a délku pobytu a zjistěte cenu ubytování v Trutnově."
+    },
+    "services": {
+      "title": "Služby a stravování",
+      "description": "Stravování pro skupiny, vybavené kuchyňky, sportovní areál v sousedství a lyžařská střediska v okolí Trutnova."
+    },
+    "surroundings": {
+      "title": "Výlety v okolí Trutnova",
+      "description": "Tipy na výlety z Penzionu Atrium: Krkonoše, Adršpašsko-teplické skály, Kuks, ZOO Dvůr Králové a rybník Dolce."
+    },
+    "gallery": {
+      "title": "Fotogalerie",
+      "description": "Prohlédněte si pokoje, kuchyňky, sociální zařízení a okolí Penzionu Atrium v Trutnově."
+    },
+    "contact": {
+      "title": "Kontakt a rezervace",
+      "description": "Rezervujte si pokoj v Penzionu Atrium, Žižkova 504, Trutnov. Telefon (+420) 731 415 455, ubytovani@penziontrutnov.cz."
+    }
+  },
   "General": {
     "tourist": "Turist",
     "contactInfo": "Kontakt",
@@ -17,7 +47,9 @@
     "surroundings": "Okolí",
     "gallery": "Galerie",
     "contact": "Kontakt",
-    "bookNow": "Rezervovat"
+    "bookNow": "Rezervovat",
+    "openMenu": "Otevřít menu",
+    "closeMenu": "Zavřít menu"
   },
   "Home": {
     "heroTitle": "Objevte krásu Trutnova  a okolí",
@@ -40,7 +72,7 @@
   },
   "Rates": {
     "title": "Ceník",
-    "buttonExplanation": "Vysvětlení typy pokojů",
+    "buttonExplanation": "Vysvětlení typů pokojů",
     "close": "Zavřít",
     "shared": "Sdílený",
     "private": "Soukromý",
@@ -68,6 +100,9 @@
     "tvPrice": "50 Kč/den",
 
     "chooseRoomTitle": "Vybrat pokoj",
+    "peopleLabel": "Počet lůžek nebo osob",
+    "stayLabel": "Délka pobytu",
+    "daysLabel": "Počet dní",
     "groundFloor": "přízemí - 28 lůžek, klubovna a kuchyňka - bezbariérový přístup",
     "firstFloor": "první patro - 27 lůžek",
     "daysText": "den",
@@ -132,9 +167,9 @@
     "krkonoseTitle": "Krkonošský národní park",
     "krkonoseDescription": "Národní park Krkonoše, nacházející se poblíž Trutnova, je přírodním rájem. Prozkoumejte jeho nedotčené krajiny, vychutnejte si procházky hustými lesy a obdivujte jedinečnou faunu. S Trutnovem jako výchozím bodem je přístup do tohoto národního parku snadný, nabízí nekonečné možnosti pro milovníky přírody.",
     "adrspachTitle": "Adršpašsko-teplické skály",
-    "adrspachDescription": "Tyto jedinečné pískovcové skalní formace se nacházejí jen krátkou cestou od Trutnova. Nabízejí fantastický zážitek z pěších výletů s dramatickými krajinami. Zahrňte informace o nejlepších turistických trasách a vstupném",
+    "adrspachDescription": "Tyto jedinečné pískovcové skalní formace se nacházejí jen krátkou cestou od Trutnova. Nabízejí fantastický zážitek z pěších výletů dramatickou krajinou. Aktuální otevírací dobu a vstupné najdete na oficiálních stránkách.",
     "kuksTitle": "Kuks",
-    "kuksDescription": "Kuks je známý svým historickým barokním nemocničním komplexem založeným hrabětem Františkem Antonínem Šporkem. Přiblížte historii nemocnice, její úchvatné sochy od Matyáše Brauna a případné prohlídky.",
+    "kuksDescription": "Kuks je známý svým historickým barokním hospitalem, který založil hrabě František Antonín Špork. Prohlédněte si úchvatné sochy od Matyáše Brauna a poznejte historii celého areálu.",
     "zooTitle": "ZOO Dvůr Králové",
     "zooDescription": "ZOO Dvůr Králové je známá zoologická zahrada nacházející se poblíž Trutnova, Česká republika. Je jednou z největších a nejuznávanějších zoo v Evropě, známou svými úsilími o ochranu a programy chovu ohrožených druhů. Návštěvníci mohou prozkoumat různé biotopy a vidět širokou škálu zvířat, včetně slonů, nosorožců, žiraf a velkých koček. Posláním zoo je podporovat ochranu divoké přírody a vzdělávat návštěvníky o důležitosti ochrany ohrožených druhů.",
     "dolceTitle": "Rybník Dolce",
@@ -144,7 +179,17 @@
     "title": "Galerie",
     "rooms": "Pokoje",
     "kitchen": "Kuchyň",
-    "exterior": "Exteriér"
+    "exterior": "Exteriér",
+    "roomAlt": "{beds}lůžkový pokoj",
+    "lowerKitchenAlt": "Kuchyň s dřezem a lednicí",
+    "upperKitchenAlt": "Kuchyň s jídelním stolem",
+    "frontAlt": "Vchod do penzionu",
+    "buildingAlt": "Budova penzionu",
+    "gardenAlt": "Zahrada s lavičkami",
+    "gateAlt": "Branka s cedulí penzionu",
+    "close": "Zavřít",
+    "previous": "Předchozí fotka",
+    "next": "Další fotka"
   },
   "Contact": {
     "title": "Kontaktujte nás",
@@ -159,10 +204,19 @@
     "messagePlaceholder": "Vaše zpráva...",
     "calculatePrice": "Spočítat cenu",
     "send": "Odeslat",
+    "bookingHint": "Pokoj si rezervujete telefonicky nebo e-mailem.",
+    "call": "Zavolat",
+    "writeEmail": "Napsat e-mail",
 
     "location": "541 01 - Trutnov, Žižkova 504",
     "telephone": "tel.: (+420) 731 415 455",
     "primaryEmail": "ubytovani@penziontrutnov.cz"
+  },
+  "NotFound": {
+    "title": "Stránka nenalezena",
+    "text": "Tato stránka neexistuje nebo byla přesunuta.",
+    "home": "Na úvodní stránku",
+    "contact": "Kontakt"
   },
   "Success": {
     "success": "Úspěch!",

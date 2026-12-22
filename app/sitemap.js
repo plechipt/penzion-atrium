@@ -22,6 +22,10 @@ export default function sitemap() {
       lastModified: new Date(),
     },
     {
+      url: "https://www.penziontrutnov.cz/cs/galerie",
+      lastModified: new Date(),
+    },
+    {
       url: "https://www.penziontrutnov.cz/cs/kontakt",
       lastModified: new Date(),
     },
@@ -45,6 +49,10 @@ export default function sitemap() {
     },
     {
       url: "https://www.penziontrutnov.cz/en/surroundings",
+      lastModified: new Date(),
+    },
+    {
+      url: "https://www.penziontrutnov.cz/en/gallery",
       lastModified: new Date(),
     },
     {

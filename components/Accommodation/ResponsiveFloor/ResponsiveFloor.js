@@ -10,6 +10,7 @@ import NumberOfPeople from "../NumberOfPeople";
 import DropdownButton from "../DropdownButton";
 import RoomImages from "../RoomImages";
 import AmountOfDays from "../AmountOfDays";
+import { useRoomPrice } from "../useRoomPrice";
 
 import { AppContext } from "@/app/[locale]/providers";
 
@@ -25,12 +26,14 @@ const ResponsiveFloor = () => {
     setPeopleOptions,
   } = useContext(AppContext);
 
-  const [touristPrice, setTouristPrice] = useState(500);
-  const [standardPrice, setStandardPrice] = useState(600);
-
   const [numberOfDays, setNumberOfDays] = useState("1");
   const [daysOptions, setDaysOptions] = useState(["1", "2"]); // 3 and more days
-  const [pricePer, setPricePer] = useState(tAcc("pricePerDayShortTerm"));
+
+  const { touristPrice, standardPrice, pricePer } = useRoomPrice(
+    stayType,
+    numberOfPeople,
+    numberOfDays
+  );
 
   return (
     <div id="choose-room" className="block lg:hidden mb-4 mx-4">
@@ -71,16 +74,10 @@ const ResponsiveFloor = () => {
 
         {/* Element 5 */}
         <DropdownButton
-          numberOfPeople={numberOfPeople}
           setNumberOfPeople={setNumberOfPeople}
-          peopleOptions={peopleOptions}
           setPeopleOptions={setPeopleOptions}
           stayType={stayType}
           setStayType={setStayType}
-          setTouristPrice={setTouristPrice}
-          setStandardPrice={setStandardPrice}
-          setPricePer={setPricePer}
-          numberOfDays={numberOfDays}
           setNumberOfDays={setNumberOfDays}
           divClass={"flex flex-col gap-2 mt-4 w-full"}
         />
