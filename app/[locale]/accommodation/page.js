@@ -1,3 +1,5 @@
+import { use } from "react";
+import { setRequestLocale } from "next-intl/server";
 import Floor from "@/components/Accommodation/Floor/Floor";
 import Tables from "@/components/Accommodation/Tables/Tables";
 import Information from "@/components/Accommodation/Information";
@@ -9,7 +11,9 @@ import { pageMetadata } from "@/utils/pageMetadata";
 export const generateMetadata = ({ params }) =>
   pageMetadata(params, "accommodation", "/accommodation");
 
-export default function Page() {
+export default function Page({ params }) {
+  setRequestLocale(use(params).locale);
+
   return (
     <main>
       <Tables />

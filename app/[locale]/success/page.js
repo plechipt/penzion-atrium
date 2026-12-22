@@ -1,9 +1,12 @@
+import { use } from "react";
+import { setRequestLocale } from "next-intl/server";
 import { useTranslations } from "next-intl";
 
 // Confirmation after sending the form, no use in search results
 export const metadata = { robots: { index: false } };
 
-const Success = () => {
+const Success = ({ params }) => {
+  setRequestLocale(use(params).locale);
   const tSuccess = useTranslations("Success");
 
   return (

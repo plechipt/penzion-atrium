@@ -6,6 +6,7 @@ import { Urbanist } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
+import { setRequestLocale } from "next-intl/server";
 
 import { routing } from "@/routing";
 import { siteName, siteUrl } from "@/utils/site";
@@ -27,12 +28,18 @@ export const metadata = {
   },
 };
 
+// Build every page in each language ahead of time.
+// Pages must call setRequestLocale, otherwise they render on every visit.
+export const generateStaticParams = () =>
+  routing.locales.map((locale) => ({ locale }));
+
 export default async function RootLayout({ children, params }) {
   const { locale } = await params;
 
   if (!hasLocale(routing.locales, locale)) {
     notFound();
   }
+  setRequestLocale(locale);
 
   return (
     <html lang={locale}>

@@ -1,3 +1,5 @@
+import { use } from "react";
+import { setRequestLocale } from "next-intl/server";
 import SkiComponent from "@/components/Services/Ski/Ski";
 import Sports from "@/components/Services/Sports/Sports";
 import MealsComponent from "@/components/Services/Meals/Meals";
@@ -9,7 +11,8 @@ import { pageMetadata } from "@/utils/pageMetadata";
 export const generateMetadata = ({ params }) =>
   pageMetadata(params, "services", "/services");
 
-const Page = () => {
+const Page = ({ params }) => {
+  setRequestLocale(use(params).locale);
   const tServices = useTranslations("Services");
 
   return (
