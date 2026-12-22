@@ -18,7 +18,7 @@
     },
     "surroundings": {
       "title": "Trips around Trutnov",
-      "description": "Places to visit from Penzion Atrium: the Krkonoše Mountains, Adršpach-Teplice rocks, Kuks, ZOO Dvůr Králové and Dolce Pond."
+      "description": "Places to visit from Penzion Atrium: the Krkonoše Mountains, Adršpach-Teplice rocks, Kuks, Safari Park Dvůr Králové and Dolce Pond."
     },
     "gallery": {
       "title": "Photo gallery",
@@ -163,18 +163,18 @@
   },
   "Surroundings": {
     "title": "Surroundings",
-    "trutnovTitle": "Trutnov city Center",
-    "trutnovDescription": "Trutnov, surrounded by the Krkonoše Mountains, is a city filled with history and nature. Discover its historic sites, enjoy local festivals, and use it as a base for outdoor adventures. Easy transportation options make exploring the surrounding area a breeze.",
-    "krkonoseTitle": "The Krkonoše Mountains National Park",
-    "krkonoseDescription": "Krkonoše Mountains National Park, located near Trutnov, is a natural wonderland. Explore its pristine landscapes, hike through lush forests, and marvel at its unique wildlife. With Trutnov as your starting point, access to this national park is easy, offering endless opportunities for outdoor enthusiasts.",
-    "adrspachTitle": "Adršpach-Teplice rocks",
-    "adrspachDescription": "These unique sandstone rock formations are located just a short drive from Trutnov. They offer a fantastic hiking experience with dramatic landscapes. You can find current opening times and entrance fees on the official website.",
-    "kuksTitle": "Kuks",
-    "kuksDescription": "Kuks is famous for its historic Baroque hospital founded by Count František Antonín Špork. Admire the stunning sculptures by Matyáš Braun and discover the history of the whole complex.",
-    "zooTitle": "ZOO Dvůr Králové",
-    "zooDescription": "ZOO Dvůr Králové is a renowned zoological garden located near Trutnov, Czech Republic. It is one of the largest and most respected zoos in Europe, known for its conservation efforts and breeding programs for endangered species. Visitors can explore diverse habitats and see a wide range of animals, including elephants, rhinoceroses, giraffes, and big cats. The zoo's mission is to promote wildlife conservation and educate visitors about the importance of protecting endangered species.",
+    "trutnovTitle": "Trutnov town centre",
+    "trutnovDescription": "A short way from the guesthouse is Krakonošovo Square, lined with arcades on every side and home to the Krakonoš fountain from 1892. The town also has its own dragon legend, with a stone dragon in the town park. Ideal for an afternoon stroll or an evening out after a day trip.",
+    "krkonoseTitle": "The Krkonoše Mountains",
+    "krkonoseDescription": "The highest mountains in the Czech Republic are almost on our doorstep. Janské Lázně, about 15 km away by car, has a cable car up Černá hora and a treetop walkway. From Pec pod Sněžkou, about 25 km away, you can hike or take the cable car up Sněžka (1,603 m). Come for hiking in summer and skiing in winter.",
+    "adrspachTitle": "Adršpach-Teplice Rocks",
+    "adrspachDescription": "A maze of sandstone towers, narrow gorges and waterfalls about 21 km from Trutnov, roughly half an hour by car. You can also get there by train, as the stop is close to the entrance. We recommend buying your tickets and parking online in advance.",
+    "kuksTitle": "Kuks Hospital",
+    "kuksDescription": "This Baroque complex, built for Count František Antonín Špork, is famous for Matyáš Bernard Braun's statues of the Virtues and Vices. See the historic pharmacy inside and the herb garden behind the building. In the woods nearby is Braun's Bethlehem, a group of sculptures carved straight into the rock. About 25 km by car.",
+    "zooTitle": "Safari Park Dvůr Králové",
+    "zooDescription": "The only place in the Czech Republic where you can drive your own car among African animals. The park is known for breeding rhinos and giraffes, and you can explore much of it on foot too. A great full-day trip with children, about 20 km from Trutnov. The drive-through safari is seasonal, so check the opening times first.",
     "dolceTitle": "Dolce Pond",
-    "dolceDescription": "Dolce Pond is a peaceful and scenic spot near Trutnov, Czech Republic. It's a great place for nature lovers to enjoy activities like fishing, boating, and picnicking. Surrounded by beautiful forests, it's the perfect location to relax and connect with nature."
+    "dolceDescription": "A popular spot for a summer swim, about 5 km from Trutnov. Children will enjoy the gentle slope into the water and the slide, and there's boat hire, minigolf and beach volleyball too. Refreshments are available in season."
   },
   "Gallery": {
     "title": "Gallery",

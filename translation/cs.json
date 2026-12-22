@@ -18,7 +18,7 @@
     },
     "surroundings": {
       "title": "Výlety v okolí Trutnova",
-      "description": "Tipy na výlety z Penzionu Atrium: Krkonoše, Adršpašsko-teplické skály, Kuks, ZOO Dvůr Králové a rybník Dolce."
+      "description": "Tipy na výlety z Penzionu Atrium: Krkonoše, Adršpašsko-teplické skály, Kuks, Safari Park Dvůr Králové a rybník Dolce."
     },
     "gallery": {
       "title": "Fotogalerie",
@@ -162,18 +162,18 @@
   },
   "Surroundings": {
     "title": "Okolí",
-    "trutnovTitle": "Centrum města Trutnov",
-    "trutnovDescription": "Trutnov, obklopený Krkonošemi, je město plné historie a přírody. Objevte jeho historická místa, užijte si místní festivaly a využijte ho jako základnu pro venkovní dobrodružství. Snadné dopravní možnosti usnadňují objevování okolní oblasti.",
-    "krkonoseTitle": "Krkonošský národní park",
-    "krkonoseDescription": "Národní park Krkonoše, nacházející se poblíž Trutnova, je přírodním rájem. Prozkoumejte jeho nedotčené krajiny, vychutnejte si procházky hustými lesy a obdivujte jedinečnou faunu. S Trutnovem jako výchozím bodem je přístup do tohoto národního parku snadný, nabízí nekonečné možnosti pro milovníky přírody.",
+    "trutnovTitle": "Centrum Trutnova",
+    "trutnovDescription": "Kousek od penzionu najdete Krakonošovo náměstí s podloubím po celém obvodu a Krakonošovou kašnou z roku 1892. Ke městu patří i pověst o drakovi, jehož kamenná socha stojí v městském parku. Ideální na odpolední procházku nebo večer po výletě.",
+    "krkonoseTitle": "Krkonoše",
+    "krkonoseDescription": "Nejvyšší české hory máte skoro za humny. Do Janských Lázní je to autem asi 15 km a čeká tam lanovka na Černou horu i Stezka korunami stromů. Z Pece pod Sněžkou, vzdálené asi 25 km, se vydáte pěšky nebo lanovkou na Sněžku (1 603 m). V létě za turistikou, v zimě na lyže.",
     "adrspachTitle": "Adršpašsko-teplické skály",
-    "adrspachDescription": "Tyto jedinečné pískovcové skalní formace se nacházejí jen krátkou cestou od Trutnova. Nabízejí fantastický zážitek z pěších výletů dramatickou krajinou. Aktuální otevírací dobu a vstupné najdete na oficiálních stránkách.",
-    "kuksTitle": "Kuks",
-    "kuksDescription": "Kuks je známý svým historickým barokním hospitalem, který založil hrabě František Antonín Špork. Prohlédněte si úchvatné sochy od Matyáše Brauna a poznejte historii celého areálu.",
-    "zooTitle": "ZOO Dvůr Králové",
-    "zooDescription": "ZOO Dvůr Králové je známá zoologická zahrada nacházející se poblíž Trutnova, Česká republika. Je jednou z největších a nejuznávanějších zoo v Evropě, známou svými úsilími o ochranu a programy chovu ohrožených druhů. Návštěvníci mohou prozkoumat různé biotopy a vidět širokou škálu zvířat, včetně slonů, nosorožců, žiraf a velkých koček. Posláním zoo je podporovat ochranu divoké přírody a vzdělávat návštěvníky o důležitosti ochrany ohrožených druhů.",
+    "adrspachDescription": "Bludiště pískovcových věží, úzkých soutěsek a vodopádů leží asi 21 km od Trutnova, autem zhruba půl hodiny. Dostanete se sem i vlakem, zastávka je kousek od vstupu. Vstupenky i parkování doporučujeme koupit předem online.",
+    "kuksTitle": "Hospitál Kuks",
+    "kuksDescription": "Barokní areál, který nechal postavit hrabě František Antonín Špork, proslavily sochy Ctností a Neřestí od Matyáše Bernarda Brauna. Uvnitř si prohlédnete historickou lékárnu, za budovou bylinkovou zahradu. Nedaleko v lese najdete Braunův Betlém, sochy vytesané přímo do skály. Autem asi 25 km.",
+    "zooTitle": "Safari Park Dvůr Králové",
+    "zooDescription": "Jediné místo v Česku, kde můžete projet mezi africkými zvířaty vlastním autem. Park je známý chovem nosorožců a žiraf a velkou část projdete i pěšky. Skvělý celodenní výlet s dětmi, asi 20 km od Trutnova. Safari pro auta je sezónní, otevírací dobu si proto ověřte předem.",
     "dolceTitle": "Rybník Dolce",
-    "dolceDescription": "Rybník Dolce je klidné a malebné místo poblíž Trutnova, Česká republika. Je ideálním místem pro milovníky přírody, kteří si chtějí užít aktivit jako rybaření, plavání a piknikování. Obklopen krásnými lesy je to ideální místo k relaxaci a spojení s přírodou."
+    "dolceDescription": "Oblíbené místo na letní koupání, asi 5 km od Trutnova. Děti ocení pozvolný vstup do vody a skluzavku, ostatní půjčovnu lodiček, minigolf nebo beachvolejbal. V sezóně je tu otevřené i občerstvení."
   },
   "Gallery": {
     "title": "Galerie",
