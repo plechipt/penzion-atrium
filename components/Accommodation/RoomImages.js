@@ -37,16 +37,11 @@ const RoomImages = ({ numberOfPeople, divClass }) => {
         alt={`${tGallery("roomAlt", { beds: numberOfPeople })} – ${
           roomsImages[currentIndex].label
         }`}
-        width={"0"}
-        height={"0"}
-        sizes="100vw"
+        fill
+        sizes="(min-width: 1024px) 240px, 100vw"
+        className="rounded-lg object-cover"
       />
-
-      <div
-        style={{ backgroundImage: `url(${roomsImages[currentIndex].src})` }}
-        className="w-full h-full rounded bg-center bg-cover duration-500"
-      ></div>
-      <div className="absolute top-0 left-0 right-0 p-0 text-white text-center font-bold bg-black/50">
+      <div className="absolute top-0 left-0 right-0 p-0 text-white text-center font-bold bg-black/50 rounded-t-lg">
         {roomsImages[currentIndex].label}
       </div>
       {/* Left Arrow */}
@@ -54,7 +49,7 @@ const RoomImages = ({ numberOfPeople, divClass }) => {
         type="button"
         aria-label={tGallery("previous")}
         onClick={prevSlide}
-        className="group-hover:block absolute top-[50%] -translate-x-0 translate-y-[-50%] left-0 text-2xl rounded-full p-2 text-white cursor-pointer"
+        className="group-hover:block absolute top-[50%] -translate-x-0 translate-y-[-50%] left-0 text-2xl rounded-full p-2 text-white drop-shadow-md cursor-pointer"
       >
         <BsChevronCompactLeft size={30} />
       </button>
@@ -63,7 +58,7 @@ const RoomImages = ({ numberOfPeople, divClass }) => {
         type="button"
         aria-label={tGallery("next")}
         onClick={nextSlide}
-        className="group-hover:block absolute top-[50%] -translate-x-0 translate-y-[-50%] right-0 text-2xl rounded-full p-2 text-white cursor-pointer"
+        className="group-hover:block absolute top-[50%] -translate-x-0 translate-y-[-50%] right-0 text-2xl rounded-full p-2 text-white drop-shadow-md cursor-pointer"
       >
         <BsChevronCompactRight size={30} />
       </button>

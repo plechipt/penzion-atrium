@@ -39,7 +39,7 @@ const CustomComponent = () => {
     <div id="choose-room" className="container">
       <div className="w-full hidden lg:block">
         {/* Heading and Subtext */}
-        <div className="mb-4">
+        <div className="mb-6">
           <h2 className="text-2xl font-bold mb-6 mt-4">
             {tAcc("chooseRoomTitle")}
           </h2>
@@ -47,7 +47,7 @@ const CustomComponent = () => {
           <p className="mt-1 text-gray-500">{tAcc("firstFloor")}</p>
         </div>
 
-        <div className="flex items-center w-full justify-between bg-floor p-6 rounded">
+        <div className="flex items-center w-full justify-between p-6 border rounded-lg shadow">
           {/* If stay type is group disable the image and show amount of days input */}
           {stayType === "group" ? (
             <AmountOfDays

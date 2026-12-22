@@ -7,7 +7,7 @@ const ContactRightSide = () => {
 
   return (
     <div>
-      <h2 className="text-black text-base font-bold leading-relaxed mb-3">
+      <h2 className="text-black text-xl font-bold leading-relaxed mb-3">
         {tContact("emails")}
       </h2>
 
@@ -16,7 +16,7 @@ const ContactRightSide = () => {
           <SMSIcon className="w-5 h-5 text-[#253871]" />
           <a
             href={emailHref}
-            className="text-neutral-500 text-base font-normal leading-relaxed hover:underline inline-block py-2 -my-2"
+            className="text-neutral-700 text-base font-normal leading-relaxed hover:underline inline-block py-2 -my-2"
           >
             {tContact("primaryEmail")}
           </a>

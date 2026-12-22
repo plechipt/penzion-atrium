@@ -69,7 +69,7 @@
     "amenitiesTitle": "Amenities",
     "wifi": "Free Wi-Fi",
     "garden": "Garden with playground",
-    "beds": "Beds from 200 Kč (8 €) per night",
+    "beds": "Beds from 200 Kč (8 €) per night",
     "parking": "Free parking",
     "wheelchair": "Wheelchair accessible",
     "bus": "Close to the bus terminal and train station",
@@ -80,8 +80,10 @@
     "title": "Rates",
     "buttonExplanation": "Explanation of room types",
     "close": "Close",
-    "shared": "Shared",
-    "private": "Private",
+    "sharedFeminine": "Shared",
+    "sharedNeuter": "Shared",
+    "privateFeminine": "Private",
+    "privateNeuter": "Private",
     "tourist": "Tourist",
     "bathroom": "Bathroom",
     "fridge": "Fridge"
@@ -92,8 +94,6 @@
     "mealTitle": "Meal",
     "mealDescription": "Only for groups for multi-day stays",
     "otherServicesTitle": "Other services",
-    "shared": "Shared",
-    "private": "Private",
     "breakfast": "Breakfast",
     "halfBoard": "Half board",
     "fullBoard": "Full Board",
@@ -109,8 +109,8 @@
     "peopleLabel": "Number of beds or people",
     "stayLabel": "Length of stay",
     "daysLabel": "Number of days",
-    "groundFloor": "ground floor - 28 beds, meeting room and kitchen - wheelchair accessible",
-    "firstFloor": "first floor - 27 beds",
+    "groundFloor": "Ground floor – 28 beds, meeting room and kitchen, wheelchair accessible",
+    "firstFloor": "First floor – 27 beds",
     "daysText": "day",
     "moreDaysText": "and more days",
     "bedroom": "bed",
@@ -136,7 +136,7 @@
 
     "informationNoticeTitle": "Information Notice",
     "informationNoticeDescription1": "According to the Sales Registration Act, the seller is obliged to issue a receipt to the buyer. At the same time, he is obliged to register the received sales with the tax administrator online, within 48 hours in the event of a technical failure",
-    "informationNoticeDescription2": "The price of the stay does include the local accommodation fee of 40Kč person/day. The price list is valid from 1.1. 2025."
+    "informationNoticeDescription2": "The price of the stay does include the local accommodation fee of 40 Kč person/day. The price list is valid from 1.1. 2025."
   },
   "Services": {
     "skiAlt": "Skiers on a slope in the Krkonoše Mountains",
@@ -194,6 +194,7 @@
     "rooms": "Rooms",
     "kitchen": "Kitchen",
     "exterior": "Exterior",
+    "bathrooms": "Bathrooms",
     "roomAlt": "{beds}-bed room",
     "lowerKitchenAlt": "Kitchen with sink and fridge",
     "upperKitchenAlt": "Kitchen with dining table",

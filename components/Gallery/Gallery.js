@@ -13,7 +13,7 @@ const Gallery = () => {
       <GallerySection title={tGallery("rooms")} images={roomImages} />
       <GallerySection title={tGallery("kitchen")} images={kitchenImages} />
       <GallerySection title={tGallery("exterior")} images={outsideImages} />
-      <GallerySection title="WC" images={toiletImages} />
+      <GallerySection title={tGallery("bathrooms")} images={toiletImages} />
     </div>
   );
 };

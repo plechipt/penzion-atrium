@@ -10,7 +10,7 @@ export default function Page({ params }) {
   setRequestLocale(use(params).locale);
 
   return (
-    <main className="lg:container">
+    <main className="container">
       <ContactUs />
     </main>
   );

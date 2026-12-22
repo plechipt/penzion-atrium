@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import { formatPrice } from "@/utils/formatPrice";
 
 const PriceOfRooms = ({ stayType, touristPrice, standardPrice, pricePer }) => {
   const tGeneral = useTranslations("General");
@@ -8,7 +9,7 @@ const PriceOfRooms = ({ stayType, touristPrice, standardPrice, pricePer }) => {
       <div className="mt-3 flex justify-center gap-6">
         <div className="flex justify-center flex-col">
           <p className="md:text-2xl text-base text-indigo-900 font-bold">
-            {touristPrice} Kč
+            {formatPrice(touristPrice)}
           </p>
           <p className="text-black text-base">{tGeneral("tourist")}</p>
         </div>
@@ -16,7 +17,7 @@ const PriceOfRooms = ({ stayType, touristPrice, standardPrice, pricePer }) => {
         {standardPrice !== undefined && stayType !== "group" ? (
           <div className="flex justify-center flex-col">
             <p className="md:text-2xl text-base text-indigo-900 font-bold">
-              {standardPrice} Kč
+              {formatPrice(standardPrice)}
             </p>
             <p className="text-black text-base">Standard</p>
           </div>

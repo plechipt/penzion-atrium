@@ -5,6 +5,7 @@ import { Button } from "@/components/UI/button.jsx";
 
 const RoomGuide = () => {
   const tRates = useTranslations("Rates");
+  const tGeneral = useTranslations("General");
   const [isExpanded, setIsExpanded] = useState(false);
 
   const toggleTableSize = () => {
@@ -21,7 +22,7 @@ const RoomGuide = () => {
                 <tr>
                   <th scope="col" className="px-3 sm:px-6 md:px-3 xl:px-6 py-3"></th>
                   <th scope="col" className="px-3 sm:px-6 md:px-3 xl:px-6 py-3">
-                    Tourist
+                    {tGeneral("tourist")}
                   </th>
                   <th scope="col" className="px-3 sm:px-6 md:px-3 xl:px-6 py-3">
                     Standard
@@ -31,23 +32,23 @@ const RoomGuide = () => {
               <tbody>
                 <tr className="odd:bg-white odd:dark:bg-gray-900 even:bg-gray-50 even:dark:bg-gray-800 border-b dark:border-gray-700">
                   <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">{tRates("bathroom")}</td>
-                  <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">{tRates("shared")}</td>
-                  <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">{tRates("private")}</td>
+                  <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">{tRates("sharedFeminine")}</td>
+                  <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">{tRates("privateFeminine")}</td>
                 </tr>
                 <tr className="odd:bg-white odd:dark:bg-gray-900 even:bg-gray-50 even:dark:bg-gray-800 border-b dark:border-gray-700">
                   <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">TV</td>
-                  <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">{tRates("shared")}</td>
-                  <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">{tRates("private")}</td>
+                  <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">{tRates("sharedFeminine")}</td>
+                  <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">{tRates("privateFeminine")}</td>
                 </tr>
                 <tr className="odd:bg-white odd:dark:bg-gray-900 even:bg-gray-50 even:dark:bg-gray-800 border-b dark:border-gray-700">
                   <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">WC</td>
-                  <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">{tRates("shared")}</td>
-                  <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">{tRates("private")}</td>
+                  <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">{tRates("sharedNeuter")}</td>
+                  <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">{tRates("privateNeuter")}</td>
                 </tr>
                 <tr className="odd:bg-white odd:dark:bg-gray-900 even:bg-gray-50 even:dark:bg-gray-800 border-b dark:border-gray-700">
                   <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">{tRates("fridge")}</td>
-                  <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">{tRates("shared")}</td>
-                  <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">{tRates("shared")}</td>
+                  <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">{tRates("sharedFeminine")}</td>
+                  <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">{tRates("sharedFeminine")}</td>
                 </tr>
               </tbody>
             </table>

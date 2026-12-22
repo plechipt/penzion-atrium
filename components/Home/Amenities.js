@@ -11,14 +11,14 @@ const Amenities = () => {
         {tHome("amenitiesTitle")}
       </h2>
 
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-10 place-items-center place-content-center ">
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-10 justify-items-center items-start place-content-center">
         {amenities.map((item, index) => (
           <div
             key={index}
             className="flex flex-col items-center gap-4 w-full max-w-[140px]"
           >
             <div className="w-20 h-14">{item.icon}</div>
-            <p className="text-base  text-center font-bold">{item.text}</p>
+            <p className="text-base text-center font-bold text-balance">{item.text}</p>
           </div>
         ))}
       </div>

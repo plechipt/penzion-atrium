@@ -46,7 +46,7 @@ const ResponsiveFloor = () => {
         <p className="mt-1 text-gray-500 text-center">{tAcc("firstFloor")}</p>
       </div>
 
-      <div className="mt-10 flex-col items-center bg-floor rounded">
+      <div className="mt-10 flex-col items-center p-4 border rounded-lg shadow">
         <div className="flex justify-between mb-4">
           {/* Element 1 */}
 
@@ -79,7 +79,7 @@ const ResponsiveFloor = () => {
           stayType={stayType}
           setStayType={setStayType}
           setNumberOfDays={setNumberOfDays}
-          divClass={"flex flex-col gap-2 mt-4 w-full"}
+          divClass={"flex flex-col gap-2 my-4 w-full"}
         />
         {stayType !== "group" ? (
           <RoomImages

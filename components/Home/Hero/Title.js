@@ -21,7 +21,7 @@ const Title = () => {
           </span>
         ))}
       </h1>
-      <p className="text-neutral-700 text-base text-center lg:text-start lg:text-xl font-light">
+      <p className="text-neutral-700 text-base text-center lg:text-start lg:text-xl">
         {tHome("subtext")}
       </p>
     </>

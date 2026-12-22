@@ -23,8 +23,8 @@ const DatePick = () => {
 
   return (
     <div>
-      <Link href="/contact">
-        <Button className="w-full bg-primary-gradient text-base py-3 px-4 gap-2.5 flex items-center justify-center font-bold">
+      <Link href="/contact" className="block lg:w-fit">
+        <Button className="w-full lg:w-auto h-12 bg-primary-gradient text-base px-8 gap-2.5 flex items-center justify-center font-bold">
           <BookNowIcon className="w-4 h-4" />
           {tHome("bookNow")}
         </Button>

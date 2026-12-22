@@ -1,13 +1,14 @@
 import { Link } from "@/navigation";
 import { useTranslations } from "next-intl";
+import { formatPrice } from "@/utils/formatPrice";
 
 const TableComponent = ({ type, typeOfStay, standard }) => {
   const tGeneral = useTranslations("General");
   const tAcc = useTranslations("Accommodation");
 
   return (
-    <div className="md:mb-3 mb-8 w-full w-[55%] justify-center align-center m-auto relative overflow-x-auto shadow-md sm:rounded-lg">
-      <table className="w-full text-sm text-left rtl:text-right text-gray-500 dark:text-gray-400">
+    <div className="md:mb-6 mb-8 w-full w-[55%] justify-center align-center m-auto relative overflow-x-auto shadow-md sm:rounded-lg">
+      <table className="w-full text-sm text-left rtl:text-right text-gray-600 dark:text-gray-400">
         <thead className="text-xs text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
           <tr>
             <th scope="col" className="px-3 sm:px-6 md:px-3 xl:px-6 py-3">
@@ -31,9 +32,9 @@ const TableComponent = ({ type, typeOfStay, standard }) => {
                 {index + 1}{" "}
                 {index !== 0 ? tAcc("moreBedroom") : tAcc("bedroom")}
               </td>
-              <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4 whitespace-nowrap">{touristPrice} Kč</td>
-              <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4 whitespace-nowrap">
-                {standard[index] !== undefined ? `${standard[index]} Kč` : "–"}
+              <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4 whitespace-nowrap font-semibold text-neutral-800">{formatPrice(touristPrice)}</td>
+              <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4 whitespace-nowrap font-semibold text-neutral-800">
+                {standard[index] !== undefined ? formatPrice(standard[index]) : "–"}
               </td>
             </tr>
           ))}

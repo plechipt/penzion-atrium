@@ -48,7 +48,7 @@ const ImageGallery = ({ galleryImages }) => {
           galleryImages.map((slide) => (
             <button
               type="button"
-              className="cursor-pointer"
+              className="cursor-pointer overflow-hidden rounded-lg"
               key={slide.index}
               onClick={() => handleOpenModal(slide.index)}
             >

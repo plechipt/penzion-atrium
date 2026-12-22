@@ -34,7 +34,11 @@ const SurroundingElement = ({
 
       <div className="w-full md:w-1/2">
         <h2 className="text-2xl font-bold mb-2 text-center md:text-start">
-          <Link href={link} target="_blank">
+          <Link
+            href={link}
+            target="_blank"
+            className="hover:underline underline-offset-4"
+          >
             {heading}
           </Link>
         </h2>

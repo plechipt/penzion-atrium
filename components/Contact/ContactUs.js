@@ -19,12 +19,12 @@ const ContactUs = () => {
 
       <div className="flex flex-col-reverse gap-8 lg:flex-row justify-center mb-20 items-stretch">
         {/* Left side with Google Map */}
-        <div className="flex-1 lg:h-auto w-full mt-6 lg:mt-0 lg:w-4/5 lg:p-4">
+        <div className="flex-1 lg:h-auto w-full lg:w-4/5">
           <GoogleMaps className="h-50" />
           <Details />
         </div>
         {/* Right side with contact form */}
-        <div className="flex-1 w-full lg:w-1/2 lg:p-4 px-4">
+        <div className="hidden lg:flex flex-1 items-center lg:pl-8">
           {/*
           <NextIntlClientProvider>
             <MotionDiv
@@ -39,7 +39,7 @@ const ContactUs = () => {
             </MotionDiv>
           </NextIntlClientProvider>
           */}
-          <div className="lg:grid grid-cols-2 w-full hidden">
+          <div className="space-y-8">
             <LeftSide />
             <RightSide />
           </div>

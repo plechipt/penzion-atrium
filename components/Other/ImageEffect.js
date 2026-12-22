@@ -26,19 +26,19 @@ const ImageEffect = ({
         className={imgClass}
       />
 
-      {/* Icon at Bottom Left Corner */}
-      <div className={iconDivClass}>
-        <a href={img} target="_blank">
+      {/* The whole photo opens the full size, the icon in the corner hints at it */}
+      <a href={img} target="_blank" className="group absolute inset-0">
+        <span className={iconDivClass}>
           <Image
             width="0"
             height="0"
             sizes="100vw"
             src={ImageIcon}
             alt={`${tGallery("openPhoto")}: ${imgAlt}`}
-            className={iconClass}
+            className={`${iconClass} transition-transform group-hover:scale-110`}
           />
-        </a>
-      </div>
+        </span>
+      </a>
     </div>
   );
 };

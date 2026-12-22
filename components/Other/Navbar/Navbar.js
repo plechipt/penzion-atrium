@@ -31,7 +31,7 @@ const Navbar = () => {
         }}
       />
 
-      <div className="hidden lg:flex items-center gap-8 ">
+      <div className="hidden lg:flex items-center gap-4 xl:gap-8">
         {/*  Links */}
         <DesktopLinks
           tNavbar={{

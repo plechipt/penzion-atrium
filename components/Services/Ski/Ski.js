@@ -10,7 +10,7 @@ const SkiComponent = () => {
   const tServices = useTranslations("Services");
 
   return (
-    <div className="flex flex-col md:flex-row items-center mb-5 md:mb-10 lg:mb-5 gap-6 md:gap-8 lg:gap-14">
+    <div className="flex flex-col md:flex-row items-center gap-6 md:gap-8 lg:gap-14">
       {/* Left Part with Image */}
       <div className="w-full md:max-w-[300px] lg:max-w-[440px]">
         <ImageEffect

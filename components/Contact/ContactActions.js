@@ -8,7 +8,7 @@ const ContactActions = () => {
   const tContact = useTranslations("Contact");
 
   return (
-    <div className="container mb-8 lg:mb-10 text-center">
+    <div className="mb-8 lg:mb-10 text-center">
       <p className="text-neutral-700 text-base mb-4">
         {tContact("bookingHint")}
       </p>
