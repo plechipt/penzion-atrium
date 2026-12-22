@@ -1,6 +1,6 @@
 import { Menu, X } from "lucide-react";
 
-const HamburgerMenu = ({ isMenuOpen, setIsMenuOpen }) => {
+const HamburgerMenu = ({ isMenuOpen, setIsMenuOpen, label }) => {
   const toggleMenu = () => {
     setIsMenuOpen(!isMenuOpen);
   };
@@ -9,8 +9,10 @@ const HamburgerMenu = ({ isMenuOpen, setIsMenuOpen }) => {
     <div className="lg:hidden relative">
       <button
         type="button"
-        className="focus:outline-none  text-neutral-700"
+        className="block p-1.5 -m-1.5 text-neutral-700"
         onClick={toggleMenu}
+        aria-label={label}
+        aria-expanded={isMenuOpen}
       >
         {isMenuOpen ? <X className="w-8 h-8" /> : <Menu className="w-8 h-8" />}
       </button>

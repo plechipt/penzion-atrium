@@ -12,11 +12,12 @@ const Rooms = () => {
       </h3>
       <div className="w-full grid grid-cols-2 grid-rows-2 gap-2.5 mt-2">
         {tourists.map((tourist, i) => (
-          <div key={i} className="flex items-center gap-4 even:ml-auto">
+          <div key={i} className="flex items-center gap-4">
             {tourist.icon}
-            <p className=" text-neutral-700 text-base font-normal leading-relaxed ">
-              {tourist.title}
-            </p>
+            <div>
+              <p className="text-base font-semibold">{tourist.label}</p>
+              <p className="text-neutral-700 text-sm">{tourist.title}</p>
+            </div>
           </div>
         ))}
       </div>
@@ -28,11 +29,12 @@ const Rooms = () => {
       </h3>
       <div className="w-full grid grid-cols-2 grid-rows-2 gap-2.5 mt-2">
         {standards.map((standard, i) => (
-          <div key={i} className="flex items-center gap-4 even:ml-auto">
+          <div key={i} className="flex items-center gap-4">
             {standard.icon}
-            <p className=" text-neutral-700 text-base font-normal leading-relaxed ">
-              {standard.title}
-            </p>
+            <div>
+              <p className="text-base font-semibold">{standard.label}</p>
+              <p className="text-neutral-700 text-sm">{standard.title}</p>
+            </div>
           </div>
         ))}
       </div>

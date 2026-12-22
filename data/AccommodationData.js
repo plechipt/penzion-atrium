@@ -27,42 +27,51 @@ import { useTranslations } from "next-intl";
 
 const AccommodationData = () => {
   const tAcc = useTranslations("Accommodation");
+  const tRates = useTranslations("Rates");
 
   const tourists = [
     {
       icon: <BathtubIcon className="w-5 h-5" />,
-      title: tAcc("shared"),
+      label: tRates("bathroom"),
+      title: tRates("sharedFeminine"),
     },
     {
       icon: <TVSquareIcon className="w-5 h-5" />,
-      title: tAcc("shared"),
+      label: "TV",
+      title: tRates("sharedFeminine"),
     },
     {
       icon: <ToiletIcon className="w-5 h-5" />,
-      title: tAcc("shared"),
+      label: "WC",
+      title: tRates("sharedNeuter"),
     },
     {
       icon: <FridgeIcon className="w-5 h-5" />,
-      title: tAcc("shared"),
+      label: tRates("fridge"),
+      title: tRates("sharedFeminine"),
     },
   ];
 
   const standards = [
     {
       icon: <BathtubIcon className="w-5 h-5" />,
-      title: tAcc("private"),
+      label: tRates("bathroom"),
+      title: tRates("privateFeminine"),
     },
     {
       icon: <TVSquareIcon className="w-5 h-5" />,
-      title: tAcc("private"),
+      label: "TV",
+      title: tRates("privateFeminine"),
     },
     {
       icon: <ToiletIcon className="w-5 h-5" />,
-      title: tAcc("private"),
+      label: "WC",
+      title: tRates("privateNeuter"),
     },
     {
       icon: <FridgeIcon className="w-5 h-5" />,
-      title: tAcc("shared"),
+      label: tRates("fridge"),
+      title: tRates("sharedFeminine"),
     },
   ];
 

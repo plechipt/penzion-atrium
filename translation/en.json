@@ -1,4 +1,35 @@
 {
+  "Metadata": {
+    "shareImageAlt": "Penzion Atrium guesthouse in Trutnov",
+    "home": {
+      "title": "Penzion Atrium Trutnov – accommodation in Trutnov",
+      "description": "Comfortable and affordable accommodation near the historical centre of Trutnov. Free parking and Wi-Fi, a garden and group discounts."
+    },
+    "rates": {
+      "title": "Room rates",
+      "description": "Prices for short-term, medium-term, long-term and group stays at Penzion Atrium in Trutnov, Czech Republic."
+    },
+    "accommodation": {
+      "title": "Rooms and price calculator",
+      "description": "Tourist and Standard rooms at Penzion Atrium. Choose the number of beds and length of stay to see the price."
+    },
+    "services": {
+      "title": "Services and meals",
+      "description": "Meals for groups, equipped kitchens, a sports centre next door and ski resorts close to Trutnov."
+    },
+    "surroundings": {
+      "title": "Trips around Trutnov",
+      "description": "Places to visit from Penzion Atrium: the Krkonoše Mountains, Adršpach-Teplice rocks, Kuks, Safari Park Dvůr Králové and Dolce Pond."
+    },
+    "gallery": {
+      "title": "Photo gallery",
+      "description": "See the rooms, kitchens, bathrooms and surroundings of Penzion Atrium in Trutnov."
+    },
+    "contact": {
+      "title": "Contact and booking",
+      "description": "Book a room at Penzion Atrium, Žižkova 504, Trutnov. Phone (+420) 731 415 455, ubytovani@penziontrutnov.cz."
+    }
+  },
   "General": {
     "tourist": "Tourist",
     "contactInfo": "Contact",
@@ -17,12 +48,18 @@
     "surroundings": "Surroundings",
     "gallery": "Gallery",
     "contact": "Contact",
-    "bookNow": "Book Now"
+    "bookNow": "Book Now",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
   },
 
   "Home": {
+    "commonRoomAlt": "Common room with a TV and tables",
+    "gardenAlt": "Garden with a fire pit and benches",
+    "kitchenAlt": "Kitchen with a dining table",
+    "barAlt": "Seating area with a bar",
     "heroTitle": "Discover the beauty of Trutnov",
-    "subtext": "Our guesthouse provides comfortable and affordable accommodation near the historical centre of Trutnov. We provide comfort and easy access to all the attractions that the city has to offer.",
+    "subtext": "Enjoy comfortable accommodation at a great price near the historic centre of Trutnov. Our guesthouse is an ideal base for exploring the town, heading out into nature and unwinding after an eventful day.",
     "checkInTitle": "Check In:",
     "checkInPlaceholder": "Check-in Date",
     "checkOutTitle": "Check Out:",
@@ -32,7 +69,7 @@
     "amenitiesTitle": "Amenities",
     "wifi": "Free Wi-Fi",
     "garden": "Garden with playground",
-    "beds": "Beds from 200 Kč (8 €) per night",
+    "beds": "Beds from 200 Kč (8 €) per night",
     "parking": "Free parking",
     "wheelchair": "Wheelchair accessible",
     "bus": "Close to the bus terminal and train station",
@@ -43,8 +80,10 @@
     "title": "Rates",
     "buttonExplanation": "Explanation of room types",
     "close": "Close",
-    "shared": "Shared",
-    "private": "Private",
+    "sharedFeminine": "Shared",
+    "sharedNeuter": "Shared",
+    "privateFeminine": "Private",
+    "privateNeuter": "Private",
     "tourist": "Tourist",
     "bathroom": "Bathroom",
     "fridge": "Fridge"
@@ -55,8 +94,6 @@
     "mealTitle": "Meal",
     "mealDescription": "Only for groups for multi-day stays",
     "otherServicesTitle": "Other services",
-    "shared": "Shared",
-    "private": "Private",
     "breakfast": "Breakfast",
     "halfBoard": "Half board",
     "fullBoard": "Full Board",
@@ -69,8 +106,11 @@
     "tvPrice": "50 Kč/day",
 
     "chooseRoomTitle": "Choose a room",
-    "groundFloor": "ground floor - 28 beds, meeting room and kitchen - wheelchair accessible",
-    "firstFloor": "first floor - 27 beds",
+    "peopleLabel": "Number of beds or people",
+    "stayLabel": "Length of stay",
+    "daysLabel": "Number of days",
+    "groundFloor": "Ground floor – 28 beds, meeting room and kitchen, wheelchair accessible",
+    "firstFloor": "First floor – 27 beds",
     "daysText": "day",
     "moreDaysText": "and more days",
     "bedroom": "bed",
@@ -96,9 +136,12 @@
 
     "informationNoticeTitle": "Information Notice",
     "informationNoticeDescription1": "According to the Sales Registration Act, the seller is obliged to issue a receipt to the buyer. At the same time, he is obliged to register the received sales with the tax administrator online, within 48 hours in the event of a technical failure",
-    "informationNoticeDescription2": "The price of the stay does include the local accommodation fee of 40Kč person/day. The price list is valid from 1.1. 2025."
+    "informationNoticeDescription2": "The price of the stay does include the local accommodation fee of 40 Kč person/day. The price list is valid from 1.1. 2025."
   },
   "Services": {
+    "skiAlt": "Skiers on a slope in the Krkonoše Mountains",
+    "sportsAlt": "Running track at the Komenský School sports centre",
+    "diningRoomAlt": "Guesthouse dining room with tables",
     "title": "Services",
     "mealsTitle": "Meals",
     "mealsDescription0": "Only for groups for multi-day stays",
@@ -126,26 +169,42 @@
     "petrikovice": "Ski area Petříkovice (9 km)",
     "zacler": "Ski area Žacléř (15 km)"
   },
+  "PhotoCredit": {
+    "photo": "Photo",
+    "edited": "cropped and resized"
+  },
   "Surroundings": {
     "title": "Surroundings",
-    "trutnovTitle": "Trutnov city Center",
-    "trutnovDescription": "Trutnov, surrounded by the Krkonoše Mountains, is a city filled with history and nature. Discover its historic sites, enjoy local festivals, and use it as a base for outdoor adventures. Easy transportation options make exploring the surrounding area a breeze.",
-    "krkonoseTitle": "The Krkonoše Mountains National Park",
-    "krkonoseDescription": "Krkonoše Mountains National Park, located near Trutnov, is a natural wonderland. Explore its pristine landscapes, hike through lush forests, and marvel at its unique wildlife. With Trutnov as your starting point, access to this national park is easy, offering endless opportunities for outdoor enthusiasts.",
-    "adrspachTitle": "Adršpach-Teplice rocks",
-    "adrspachDescription": "These unique sandstone rock formations are located just a short drive from Trutnov. They offer a fantastic hiking experience with dramatic landscapes. Include information on the best hiking routes and entrance fees.",
-    "kuksTitle": "Kuks",
-    "kuksDescription": "Kuks is famous for its historic Baroque hospital founded by Count František Antonín Špork. Explain the hospital's history, its stunning sculptures by Matyáš Braun, and any guided tours available.",
-    "zooTitle": "ZOO Dvůr Králové",
-    "zooDescription": "ZOO Dvůr Králové is a renowned zoological garden located near Trutnov, Czech Republic. It is one of the largest and most respected zoos in Europe, known for its conservation efforts and breeding programs for endangered species. Visitors can explore diverse habitats and see a wide range of animals, including elephants, rhinoceroses, giraffes, and big cats. The zoo's mission is to promote wildlife conservation and educate visitors about the importance of protecting endangered species.",
+    "trutnovTitle": "Trutnov town centre",
+    "trutnovDescription": "A short way from the guesthouse is Krakonošovo Square, lined with arcades on every side and home to the Krakonoš fountain from 1892. The town also has its own dragon legend, with a stone dragon in the town park. Ideal for an afternoon stroll or an evening out after a day trip.",
+    "krkonoseTitle": "The Krkonoše Mountains",
+    "krkonoseDescription": "The highest mountains in the Czech Republic are almost on our doorstep. Janské Lázně, about 15 km away by car, has a cable car up Černá hora and a treetop walkway. From Pec pod Sněžkou, about 25 km away, you can hike or take the cable car up Sněžka (1,603 m). Come for hiking in summer and skiing in winter.",
+    "adrspachTitle": "Adršpach-Teplice Rocks",
+    "adrspachDescription": "A maze of sandstone towers, narrow gorges and waterfalls about 21 km from Trutnov, roughly half an hour by car. You can also get there by train, as the stop is close to the entrance. We recommend buying your tickets and parking online in advance.",
+    "kuksTitle": "Kuks Hospital",
+    "kuksDescription": "This Baroque complex, built for Count František Antonín Špork, is famous for Matyáš Bernard Braun's statues of the Virtues and Vices. See the historic pharmacy inside and the herb garden behind the building. In the woods nearby is Braun's Bethlehem, a group of sculptures carved straight into the rock. About 25 km by car.",
+    "zooTitle": "Safari Park Dvůr Králové",
+    "zooDescription": "The only place in the Czech Republic where you can drive your own car among African animals. The park is known for breeding rhinos and giraffes, and you can explore much of it on foot too. A great full-day trip with children, about 20 km from Trutnov. The drive-through safari is seasonal, so check the opening times first.",
     "dolceTitle": "Dolce Pond",
-    "dolceDescription": "Dolce Pond is a peaceful and scenic spot near Trutnov, Czech Republic. It's a great place for nature lovers to enjoy activities like fishing, boating, and picnicking. Surrounded by beautiful forests, it's the perfect location to relax and connect with nature.. Is this how you imagined it? I can simplify the text so it can be more human"
+    "dolceDescription": "A popular spot for a summer swim, about 5 km from Trutnov. Children will enjoy the gentle slope into the water and the slide, and there's boat hire, minigolf and beach volleyball too. Refreshments are available in season."
   },
   "Gallery": {
+    "openPhoto": "Open photo",
     "title": "Gallery",
     "rooms": "Rooms",
     "kitchen": "Kitchen",
-    "exterior": "Exterior"
+    "exterior": "Exterior",
+    "bathrooms": "Bathrooms",
+    "roomAlt": "{beds}-bed room",
+    "lowerKitchenAlt": "Kitchen with sink and fridge",
+    "upperKitchenAlt": "Kitchen with dining table",
+    "frontAlt": "Entrance to the guesthouse",
+    "buildingAlt": "Guesthouse building",
+    "gardenAlt": "Garden with benches",
+    "gateAlt": "Gate with the guesthouse sign",
+    "close": "Close",
+    "previous": "Previous photo",
+    "next": "Next photo"
   },
   "Contact": {
     "title": "Contact Us",
@@ -160,10 +219,19 @@
     "messagePlaceholder": "Your message...",
     "calculatePrice": "Calculate the price",
     "send": "Send",
+    "bookingHint": "To book a room, call us or send us an email.",
+    "call": "Call us",
+    "writeEmail": "Send an email",
 
     "location": "541 01 - Trutnov, Žižkova 504",
     "telephone": "tel.: (+420) 731 415 455",
     "primaryEmail": "ubytovani@penziontrutnov.cz"
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "text": "This page doesn't exist or has been moved.",
+    "home": "Go to the home page",
+    "contact": "Contact"
   },
   "Success": {
     "success": "Success!",

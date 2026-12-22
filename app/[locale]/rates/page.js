@@ -1,8 +1,15 @@
+import { use } from "react";
+import { setRequestLocale } from "next-intl/server";
 import { useTranslations } from "next-intl";
 import Table from "@/components/Rates/Table";
 import { NextIntlClientProvider } from "next-intl";
+import { pageMetadata } from "@/utils/pageMetadata";
 
-export default function Page() {
+export const generateMetadata = ({ params }) =>
+  pageMetadata(params, "rates", "/rates");
+
+export default function Page({ params }) {
+  setRequestLocale(use(params).locale);
   const tRates = useTranslations("Rates");
 
   return (

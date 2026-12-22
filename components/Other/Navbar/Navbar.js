@@ -26,10 +26,12 @@ const Navbar = () => {
           gallery: tNavbar("gallery"),
           contact: tNavbar("contact"),
           bookNow: tNavbar("bookNow"),
+          openMenu: tNavbar("openMenu"),
+          closeMenu: tNavbar("closeMenu"),
         }}
       />
 
-      <div className="hidden lg:flex items-center gap-8 ">
+      <div className="hidden lg:flex items-center gap-4 xl:gap-8">
         {/*  Links */}
         <DesktopLinks
           tNavbar={{

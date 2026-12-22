@@ -19,7 +19,7 @@ const Others = () => {
                 </p>
               </div>
             </div>
-            <p className="text-right text-indigo-900 text-base font-bold leading-relaxed">
+            <p className="pl-3 whitespace-nowrap text-right text-indigo-900 text-base font-bold leading-relaxed">
               {other.price}
             </p>
           </div>

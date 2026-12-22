@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-import { USFlag, CzechFlag } from "@/public/vectors/getIcons";
+import { USFlag, CzechFlag, GermanFlag, PolishFlag } from "@/public/vectors/getIcons";
 
 const NavbarData = () => {
   /*
@@ -17,7 +17,7 @@ const NavbarData = () => {
       icon: CzechFlag,
       flag: (
         <div className="w-5 h-5 flex items-center justify-center rounded-full overflow-hidden">
-          <Image className="w-full h-full" src={CzechFlag} alt="US Flag" />
+          <Image className="w-full h-full" src={CzechFlag} alt="Czech Flag" />
         </div>
       ),
     },
@@ -28,6 +28,26 @@ const NavbarData = () => {
       flag: (
         <div className="w-5 h-5 flex items-center justify-center rounded-full overflow-hidden">
           <Image className="w-full h-full" src={USFlag} alt="US Flag" />
+        </div>
+      ),
+    },
+    {
+      code: "de",
+      name: "DE",
+      icon: GermanFlag,
+      flag: (
+        <div className="w-5 h-5 flex items-center justify-center rounded-full overflow-hidden">
+          <Image className="w-full h-full" src={GermanFlag} alt="German Flag" />
+        </div>
+      ),
+    },
+    {
+      code: "pl",
+      name: "PL",
+      icon: PolishFlag,
+      flag: (
+        <div className="w-5 h-5 flex items-center justify-center rounded-full overflow-hidden">
+          <Image className="w-full h-full" src={PolishFlag} alt="Polish Flag" />
         </div>
       ),
     },

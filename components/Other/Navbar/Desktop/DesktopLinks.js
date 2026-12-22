@@ -15,11 +15,13 @@ const DesktopLinks = ({ tNavbar }) => {
 
   const pathname = usePathname();
 
-  const notActiveLinkClass = "text-base font-bold";
-  const activeLinkClass = "text-base font-bold text-indigo-900";
+  const notActiveLinkClass =
+    "text-sm xl:text-base font-bold transition-colors hover:text-indigo-900";
+  const activeLinkClass =
+    "text-sm xl:text-base font-bold text-indigo-900 underline decoration-2 underline-offset-8";
 
   return (
-    <nav className="hidden lg:flex gap-6">
+    <nav className="hidden lg:flex gap-3 xl:gap-6">
       <Link
         className={pathname === "/" ? activeLinkClass : notActiveLinkClass}
         href="/"

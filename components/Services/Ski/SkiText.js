@@ -19,10 +19,10 @@ const SkiText = () => {
             key={item.id}
             href={item.link}
             target="_blank"
-            className="flex gap-4 items-center"
+            className="group flex gap-4 items-center"
           >
             {item.icon}
-            <p className=" text-neutral-700 text-lg font-normal">{item.text}</p>
+            <p className=" text-neutral-700 text-lg font-normal group-hover:underline">{item.text}</p>
           </Link>
         ))}
       </div>
