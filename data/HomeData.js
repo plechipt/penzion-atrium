@@ -54,19 +54,19 @@ const HomeData = () => {
   const images = [
     {
       image: HomeImage1,
-      alt: "4 Room Image",
+      alt: tHome("commonRoomAlt"),
     },
     {
       image: HomeImage2,
-      alt: "Terrace Image",
+      alt: tHome("gardenAlt"),
     },
     {
       image: HomeImage3,
-      alt: "Reception Image",
+      alt: tHome("kitchenAlt"),
     },
     {
       image: HomeImage4,
-      alt: "2 Room Image",
+      alt: tHome("barAlt"),
     },
   ];
 

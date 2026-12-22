@@ -1,5 +1,6 @@
 {
   "Metadata": {
+    "shareImageAlt": "Penzion Atrium guesthouse in Trutnov",
     "home": {
       "title": "Penzion Atrium Trutnov – accommodation in Trutnov",
       "description": "Comfortable and affordable accommodation near the historical centre of Trutnov. Free parking and Wi-Fi, a garden and group discounts."
@@ -53,6 +54,10 @@
   },
 
   "Home": {
+    "commonRoomAlt": "Common room with a TV and tables",
+    "gardenAlt": "Garden with a fire pit and benches",
+    "kitchenAlt": "Kitchen with a dining table",
+    "barAlt": "Seating area with a bar",
     "heroTitle": "Discover the beauty of Trutnov",
     "subtext": "Our guesthouse provides comfortable and affordable accommodation near the historical centre of Trutnov. We provide comfort and easy access to all the attractions that the city has to offer.",
     "checkInTitle": "Check In:",
@@ -134,6 +139,9 @@
     "informationNoticeDescription2": "The price of the stay does include the local accommodation fee of 40Kč person/day. The price list is valid from 1.1. 2025."
   },
   "Services": {
+    "skiAlt": "Skiers on a slope in the Krkonoše Mountains",
+    "sportsAlt": "Running track at the Komenský School sports centre",
+    "diningRoomAlt": "Guesthouse dining room with tables",
     "title": "Services",
     "mealsTitle": "Meals",
     "mealsDescription0": "Only for groups for multi-day stays",
@@ -181,6 +189,7 @@
     "dolceDescription": "A popular spot for a summer swim, about 5 km from Trutnov. Children will enjoy the gentle slope into the water and the slide, and there's boat hire, minigolf and beach volleyball too. Refreshments are available in season."
   },
   "Gallery": {
+    "openPhoto": "Open photo",
     "title": "Gallery",
     "rooms": "Rooms",
     "kitchen": "Kitchen",

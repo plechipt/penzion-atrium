@@ -6,6 +6,8 @@ export const routing = defineRouting({
   localePrefix: 'always',
   localeDetection: false,
   localeCookie: false,
+  // utils/pageMetadata.js writes the language links instead
+  alternateLinks: false,
   pathnames: {
     '/': '/',
     '/rates': {cs: '/cenik', en: '/rates'},

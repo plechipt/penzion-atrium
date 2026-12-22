@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 import { ImageIcon } from "@/public/images/getImages";
 
 const ImageEffect = ({
@@ -10,6 +11,8 @@ const ImageEffect = ({
   iconDivClass,
   sizes = "100vw",
 }) => {
+  const tGallery = useTranslations("Gallery");
+
   return (
     <div className={divClass}>
       <Image
@@ -29,7 +32,7 @@ const ImageEffect = ({
             height="0"
             sizes="100vw"
             src={ImageIcon}
-            alt="Icon"
+            alt={`${tGallery("openPhoto")}: ${imgAlt}`}
             className={iconClass}
           />
         </a>

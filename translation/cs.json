@@ -1,5 +1,6 @@
 {
   "Metadata": {
+    "shareImageAlt": "Budova Penzionu Atrium v Trutnově",
     "home": {
       "title": "Penzion Atrium Trutnov – ubytování v Trutnově",
       "description": "Výhodné a cenově dostupné ubytování v blízkosti historického centra Trutnova. Parkování a Wi-Fi zdarma, zahrada a slevy pro skupiny."
@@ -52,6 +53,10 @@
     "closeMenu": "Zavřít menu"
   },
   "Home": {
+    "commonRoomAlt": "Společenská místnost s televizí a stoly",
+    "gardenAlt": "Zahrada s ohništěm a lavičkami",
+    "kitchenAlt": "Kuchyňka s jídelním stolem",
+    "barAlt": "Posezení s barem",
     "heroTitle": "Objevte krásu Trutnova  a okolí",
     "subtext": "Náš penzion poskytuje výhodné a cenově dostupné ubytování v blízkosti historického centra Trutnova. Zajišťujeme pohodlí a snadný přístup ke všem zajímavostem, které město nabízí.",
     "checkInTitle": "Příjezd:",
@@ -133,6 +138,9 @@
     "informationNoticeDescription2": "V ceně pobytu je započten obecní poplatek z ubytovaní ve výši 40Kč osoba/den. Provozovatel není plátce DPH. Ceník je platný od 1.1. 2025."
   },
   "Services": {
+    "skiAlt": "Lyžaři na sjezdovce v Krkonoších",
+    "sportsAlt": "Atletická dráha ve sportovním areálu ZŠ Komenského",
+    "diningRoomAlt": "Jídelna penzionu se stoly",
     "title": "Služby",
     "mealsTitle": "Stravování",
     "mealsDescription0": "Pouze pro skupiny při vícedenním pobytu",
@@ -180,6 +188,7 @@
     "dolceDescription": "Oblíbené místo na letní koupání, asi 5 km od Trutnova. Děti ocení pozvolný vstup do vody a skluzavku, ostatní půjčovnu lodiček, minigolf nebo beachvolejbal. V sezóně je tu otevřené i občerstvení."
   },
   "Gallery": {
+    "openPhoto": "Otevřít fotku",
     "title": "Galerie",
     "rooms": "Pokoje",
     "kitchen": "Kuchyň",

@@ -8,6 +8,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 
 import { routing } from "@/routing";
+import { siteName, siteUrl } from "@/utils/site";
 import { Providers } from "./providers";
 
 import Navbar from "@/components/Other/Navbar/Navbar";
@@ -19,10 +20,10 @@ const urbanist = Urbanist({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://www.penziontrutnov.cz"),
+  metadataBase: new URL(siteUrl),
   title: {
-    default: "Penzion Atrium Trutnov",
-    template: "%s | Penzion Atrium Trutnov",
+    default: siteName,
+    template: `%s | ${siteName}`,
   },
 };
 

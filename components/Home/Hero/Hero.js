@@ -1,10 +1,13 @@
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 import { CardImage } from "@/public/images/getImages";
 
 import Title from "./Title";
 import DatePick from "./DatePick";
 
 const Hero = () => {
+  const tGallery = useTranslations("Gallery");
+
   return (
     <div className="flex flex-col items-center justify-between lg:flex-row container py-6 lg:py-3">
       {/* Left side */}
@@ -18,7 +21,7 @@ const Hero = () => {
         <Image
           src={CardImage}
           className="mt-4 rounded-2xl h-full w-full "
-          alt="City Image"
+          alt={tGallery("buildingAlt")}
           priority={true}
           sizes="(min-width: 640px) 577px, calc(100vw - 4rem)"
         />

@@ -1,5 +1,8 @@
 import { useTranslations } from "next-intl";
 
+// Confirmation after sending the form, no use in search results
+export const metadata = { robots: { index: false } };
+
 const Success = () => {
   const tSuccess = useTranslations("Success");
 
