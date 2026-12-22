@@ -1,7 +1,6 @@
 "use client";
 import { useState } from "react";
 
-import Image from "next/image";
 import { useLocale } from "next-intl";
 import NavbarData from "@/data/NavbarData";
 import { useRouter, usePathname } from "@/navigation";
@@ -22,6 +21,8 @@ const IconLanguageSwitcher = () => {
     (language) => language.code !== locale
   );
 
+  const CurrentFlag = currentLanguage[0].icon;
+
   const toggleExpanded = () => {
     setExpanded(!expanded);
   };
@@ -36,12 +37,12 @@ const IconLanguageSwitcher = () => {
         type="button"
         className="block w-11 h-11 p-1"
         onClick={toggleExpanded}
+        aria-label={currentLanguage[0].name}
         aria-expanded={expanded}
       >
-        <Image
+        <CurrentFlag
           className="border-2 border-indigo-900 rounded-full w-full h-full"
-          src={currentLanguage[0].icon}
-          alt={currentLanguage[0].name}
+          aria-hidden="true"
         />
       </button>
       {expanded && (
@@ -51,12 +52,12 @@ const IconLanguageSwitcher = () => {
               key={language.code}
               type="button"
               className="block w-11 h-11 p-1"
+              aria-label={language.name}
               onClick={() => switchLanguage(language.code)}
             >
-              <Image
-                src={language.icon}
-                alt={language.name}
+              <language.icon
                 className="rounded-full border-2 border-indigo-900 w-full h-full"
+                aria-hidden="true"
               />
             </button>
           ))}

@@ -14,7 +14,7 @@ const Others = () => {
                 <div className="text-base font-semibold leading-relaxed">
                   {other.title}
                 </div>
-                <p className=" text-neutral-700 text-sm font-normal">
+                <p className=" text-neutral-700 dark:text-neutral-300 text-sm font-normal">
                   {other.description}
                 </p>
               </div>

@@ -50,7 +50,8 @@
     "contact": "Kontakt",
     "bookNow": "Buchen",
     "openMenu": "Menü öffnen",
-    "closeMenu": "Menü schließen"
+    "closeMenu": "Menü schließen",
+    "toggleTheme": "Zwischen hellem und dunklem Modus wechseln"
   },
   "Home": {
     "commonRoomAlt": "Gemeinschaftsraum mit Fernseher und Tischen",

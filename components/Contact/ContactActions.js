@@ -9,7 +9,7 @@ const ContactActions = () => {
 
   return (
     <div className="mb-8 lg:mb-10 text-center">
-      <p className="text-neutral-700 text-base mb-4">
+      <p className="text-neutral-700 dark:text-neutral-300 text-base mb-4">
         {tContact("bookingHint")}
       </p>
       <div className="flex flex-col sm:flex-row justify-center gap-3">

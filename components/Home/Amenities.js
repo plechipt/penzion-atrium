@@ -7,7 +7,7 @@ const Amenities = () => {
 
   return (
     <div className="container max-w-fit mx-auto mb-16 mt-16 lg:my-16 text-center">
-      <h2 className="text-center text-black text-4xl font-bold mb-16">
+      <h2 className="text-center text-black dark:text-white text-4xl font-bold mb-16">
         {tHome("amenitiesTitle")}
       </h2>
 

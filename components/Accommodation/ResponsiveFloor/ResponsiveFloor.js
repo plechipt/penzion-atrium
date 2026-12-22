@@ -42,8 +42,8 @@ const ResponsiveFloor = () => {
         <h2 className="text-2xl text-center font-bold mb-6 mt-4">
           {tAcc("chooseRoomTitle")}
         </h2>
-        <p className="text-gray-500 text-center">{tAcc("groundFloor")}</p>
-        <p className="mt-1 text-gray-500 text-center">{tAcc("firstFloor")}</p>
+        <p className="text-gray-500 dark:text-gray-400 text-center">{tAcc("groundFloor")}</p>
+        <p className="mt-1 text-gray-500 dark:text-gray-400 text-center">{tAcc("firstFloor")}</p>
       </div>
 
       <div className="mt-10 flex-col items-center p-4 border rounded-lg shadow">

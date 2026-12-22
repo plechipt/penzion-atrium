@@ -19,16 +19,16 @@ const Dropdown = ({ value, onChange, options, divClass, label }) => {
       >
         <SelectTrigger
           aria-label={label}
-          className="bg-white border-gray-300 rounded px-2 py-3 h-auto gap-2 focus-visible:ring-2"
+          className="bg-white dark:bg-popover border-gray-300 dark:border-gray-600 rounded px-2 py-3 h-auto gap-2 focus-visible:ring-2"
         >
           <SelectValue placeholder={value}>{value}</SelectValue>
         </SelectTrigger>
-        <SelectContent className="min-w-0 bg-white border-gray-300 rounded">
+        <SelectContent className="min-w-0 bg-white dark:bg-popover border-gray-300 dark:border-gray-600 rounded">
           {options.map((option, index) => (
             <SelectItem
               key={index}
               value={String(index)}
-              className="cursor-pointer px-2 py-2 focus:bg-gray-200"
+              className="cursor-pointer px-2 py-2 focus:bg-gray-200 dark:focus:bg-gray-700"
             >
               {option}
             </SelectItem>

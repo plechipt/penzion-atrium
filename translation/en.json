@@ -50,7 +50,8 @@
     "contact": "Contact",
     "bookNow": "Book Now",
     "openMenu": "Open menu",
-    "closeMenu": "Close menu"
+    "closeMenu": "Close menu",
+    "toggleTheme": "Switch between light and dark mode"
   },
 
   "Home": {

@@ -10,7 +10,7 @@ export default function NotFound() {
       <h1 className="md:text-5xl text-4xl font-bold mb-6">
         {tNotFound("title")}
       </h1>
-      <p className="text-neutral-700 text-base mb-8">{tNotFound("text")}</p>
+      <p className="text-neutral-700 dark:text-neutral-300 text-base mb-8">{tNotFound("text")}</p>
       <div className="flex flex-col sm:flex-row justify-center gap-3">
         <Button
           asChild

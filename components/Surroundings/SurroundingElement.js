@@ -42,7 +42,7 @@ const SurroundingElement = ({
             {heading}
           </Link>
         </h2>
-        <p className="text-gray-600 text-base">{text}</p>
+        <p className="text-gray-600 dark:text-gray-300 text-base">{text}</p>
       </div>
     </div>
   );

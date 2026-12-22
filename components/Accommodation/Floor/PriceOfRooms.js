@@ -11,7 +11,7 @@ const PriceOfRooms = ({ stayType, touristPrice, standardPrice, pricePer }) => {
           <p className="text-indigo-900 text-3xl font-bold ">
             {formatPrice(touristPrice)}
           </p>
-          <p className="text-black text-xl font-normal">
+          <p className="text-black dark:text-white text-xl font-normal">
             {tGeneral("tourist")}
           </p>
         </div>
@@ -20,11 +20,11 @@ const PriceOfRooms = ({ stayType, touristPrice, standardPrice, pricePer }) => {
             <p className="text-indigo-900 text-3xl font-bold ">
               {formatPrice(standardPrice)}
             </p>
-            <p className="text-black text-xl font-normal">Standard</p>
+            <p className="text-black dark:text-white text-xl font-normal">Standard</p>
           </div>
         ) : null}
       </div>
-      <div className="text-gray-500">{pricePer}</div>
+      <div className="text-gray-500 dark:text-gray-400">{pricePer}</div>
     </div>
   );
 };
