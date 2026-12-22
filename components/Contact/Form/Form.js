@@ -200,7 +200,7 @@ const ContactForm = () => {
             oneDay: tAcc("oneDay"),
             twoOrMoreDays: tAcc("twoOrMoreDays"),
             bedroom: tAcc("bedroom"),
-            moreBedroom: tAcc("moreBedroom"),
+            moreBedroom: tAcc("moreBedroom", { count: Number(people) }),
             peoplet: tAcc("people"),
           }}
         />

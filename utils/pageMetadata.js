@@ -3,7 +3,12 @@ import { getPathname } from "@/navigation";
 import { routing } from "@/routing";
 import { shareImage, siteName } from "@/utils/site";
 
-const openGraphLocales = { cs: "cs_CZ", en: "en_US" };
+const openGraphLocales = {
+  cs: "cs_CZ",
+  en: "en_US",
+  de: "de_DE",
+  pl: "pl_PL",
+};
 
 // Title, description, language links and share preview for one page.
 // "page" is the key in the "Metadata" translations, "href" the path in routing.js

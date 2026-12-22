@@ -62,3 +62,5 @@ export { default as UserIcon2 } from "@/public/vectors/svg/user2.svg";
 //export { default as CzechRIcon } from "@/public/vectors/svg/czech_flag.svg";
 export { default as USFlag } from "@/public/images/vectors/usa_flag.png";
 export { default as CzechFlag } from "@/public/images/vectors/czech_flag.png";
+export { default as GermanFlag } from "@/public/images/vectors/german_flag.png";
+export { default as PolishFlag } from "@/public/images/vectors/polish_flag.png";

@@ -14,11 +14,13 @@ import { Button } from "@/components/UI/button";
 import { Calendar } from "@/components/UI/calendar";
 
 import { format } from "date-fns";
-import { enUS, cs } from "date-fns/locale";
+import { cs, de, enUS, pl } from "date-fns/locale";
+
+const dateLocales = { cs, en: enUS, de, pl };
 
 export function DatePicker({ date, setDate, label, placeholder }) {
   const locale = useLocale();
-  const currentLocale = locale === "cs" ? cs : enUS;
+  const currentLocale = dateLocales[locale];
 
   return (
     <Popover>

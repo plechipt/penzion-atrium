@@ -44,21 +44,24 @@ const IconLanguageSwitcher = () => {
           alt={currentLanguage[0].name}
         />
       </button>
-      {expanded &&
-        otherLanguages.map((language) => (
-          <button
-            key={language.code}
-            type="button"
-            className="absolute top-full left-0 z-40 w-11 h-11 p-1"
-            onClick={() => switchLanguage(language.code)}
-          >
-            <Image
-              src={language.icon}
-              alt={language.name}
-              className="rounded-full border-2 border-indigo-900 w-full h-full"
-            />
-          </button>
-        ))}
+      {expanded && (
+        <div className="absolute top-full left-0 z-40 flex flex-col">
+          {otherLanguages.map((language) => (
+            <button
+              key={language.code}
+              type="button"
+              className="block w-11 h-11 p-1"
+              onClick={() => switchLanguage(language.code)}
+            >
+              <Image
+                src={language.icon}
+                alt={language.name}
+                className="rounded-full border-2 border-indigo-900 w-full h-full"
+              />
+            </button>
+          ))}
+        </div>
+      )}
     </div>
   );
 };

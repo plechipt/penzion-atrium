@@ -30,7 +30,9 @@ const TableComponent = ({ type, typeOfStay, standard }) => {
             >
               <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">
                 {index + 1}{" "}
-                {index !== 0 ? tAcc("moreBedroom") : tAcc("bedroom")}
+                {index !== 0
+                  ? tAcc("moreBedroom", { count: index + 1 })
+                  : tAcc("bedroom")}
               </td>
               <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4 whitespace-nowrap font-semibold text-neutral-800">{formatPrice(touristPrice)}</td>
               <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4 whitespace-nowrap font-semibold text-neutral-800">

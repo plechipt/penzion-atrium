@@ -1,4 +1,4 @@
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
 import Dropdown from "@/components/Other/Dropdown";
 import { UserIcon, UserIcon2 } from "@/public/vectors/getIcons";
 
@@ -13,7 +13,6 @@ const NumberOfPeople = ({
   peopleOptions,
   setNumberOfDays,
 }) => {
-  const locale = useLocale();
   const tAcc = useTranslations("Accommodation");
 
   let numberText;
@@ -21,8 +20,8 @@ const NumberOfPeople = ({
     numberText = tAcc("people");
   } else {
     numberText =
-      locale === "en" && numberOfPeople > 1
-        ? tAcc("moreBedroom")
+      numberOfPeople > 1
+        ? tAcc("moreBedroom", { count: numberOfPeople })
         : tAcc("bedroom");
   }
 

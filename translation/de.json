@@ -1,0 +1,239 @@
+{
+  "Metadata": {
+    "shareImageAlt": "Gebäude der Pension Atrium in Trutnov",
+    "home": {
+      "title": "Penzion Atrium Trutnov – Unterkunft in Trutnov (Trautenau)",
+      "description": "Komfortable und preiswerte Unterkunft nahe der historischen Altstadt von Trutnov (Trautenau) am Riesengebirge. Parkplatz und WLAN kostenlos, Garten und Gruppenrabatte."
+    },
+    "rates": {
+      "title": "Zimmerpreise",
+      "description": "Preise für kurze, mittellange und lange Aufenthalte sowie für Gruppen in der Pension Atrium in Trutnov, Tschechien."
+    },
+    "accommodation": {
+      "title": "Zimmer und Preisrechner",
+      "description": "Zimmer der Kategorien Tourist und Standard in der Pension Atrium. Wählen Sie Bettenzahl und Aufenthaltsdauer und sehen Sie sofort den Preis."
+    },
+    "services": {
+      "title": "Leistungen und Verpflegung",
+      "description": "Verpflegung für Gruppen, ausgestattete Küchen, ein Sportzentrum nebenan und Skigebiete in der Nähe von Trutnov."
+    },
+    "surroundings": {
+      "title": "Ausflüge rund um Trutnov",
+      "description": "Ausflugsziele ab der Pension Atrium: Riesengebirge, Adersbach-Weckelsdorfer Felsen, Kuks, Safari Park Dvůr Králové und der Teich Dolce."
+    },
+    "gallery": {
+      "title": "Fotogalerie",
+      "description": "Sehen Sie sich die Zimmer, Küchen, Bäder und die Umgebung der Pension Atrium in Trutnov an."
+    },
+    "contact": {
+      "title": "Kontakt und Buchung",
+      "description": "Buchen Sie ein Zimmer in der Pension Atrium, Žižkova 504, Trutnov. Telefon (+420) 731 415 455, ubytovani@penziontrutnov.cz."
+    }
+  },
+  "General": {
+    "tourist": "Tourist",
+    "contactInfo": "Kontakt",
+    "emails": "E-Mail",
+    "bookNow": "Jetzt buchen",
+    "cookieNotice": "🍪 Cookie-Hinweis",
+    "cookieText": "Wir verwenden Cookies, um Ihnen das bestmögliche Erlebnis auf unserer Website zu bieten.",
+    "accept": "Akzeptieren",
+    "deny": "Ablehnen"
+  },
+  "Navbar": {
+    "home": "Start",
+    "rates": "Preise",
+    "accommodation": "Unterkunft",
+    "services": "Leistungen",
+    "surroundings": "Umgebung",
+    "gallery": "Galerie",
+    "contact": "Kontakt",
+    "bookNow": "Buchen",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen"
+  },
+  "Home": {
+    "commonRoomAlt": "Gemeinschaftsraum mit Fernseher und Tischen",
+    "gardenAlt": "Garten mit Feuerstelle und Bänken",
+    "kitchenAlt": "Küche mit Esstisch",
+    "barAlt": "Sitzbereich mit Bar",
+    "heroTitle": "Entdecken Sie Trutnov und Umgebung",
+    "subtext": "Genießen Sie eine komfortable Unterkunft zum günstigen Preis nahe der historischen Altstadt von Trutnov. Unsere Pension ist der ideale Ausgangspunkt, um die Stadt zu erkunden, Ausflüge in die Natur zu machen und sich nach einem erlebnisreichen Tag zu erholen.",
+    "checkInTitle": "Anreise:",
+    "checkInPlaceholder": "Anreisedatum",
+    "checkOutTitle": "Abreise:",
+    "checkOutPlaceholder": "Abreisedatum",
+    "bookNow": "Jetzt buchen",
+
+    "amenitiesTitle": "Ausstattung",
+    "wifi": "Kostenloses WLAN",
+    "garden": "Garten mit Spielplatz",
+    "beds": "Übernachtung ab 200 Kč (8 €)",
+    "parking": "Kostenlose Parkplätze",
+    "wheelchair": "Barrierefreier Zugang",
+    "bus": "Nahe Busbahnhof und Bahnhof",
+    "groups": "Rabatte für Gruppen und Langzeitgäste",
+    "tv": "Küche und Gemeinschaftsraum mit TV"
+  },
+  "Rates": {
+    "title": "Preise",
+    "buttonExplanation": "Zimmertypen im Vergleich",
+    "close": "Schließen",
+    "sharedFeminine": "Gemeinschaftlich",
+    "sharedNeuter": "Gemeinschaftlich",
+    "privateFeminine": "Privat",
+    "privateNeuter": "Privat",
+    "tourist": "Tourist",
+    "bathroom": "Bad",
+    "fridge": "Kühlschrank"
+  },
+  "Accommodation": {
+    "title": "Unterkunft",
+    "roomTypeTitle": "Zimmertyp",
+    "mealTitle": "Verpflegung",
+    "mealDescription": "Nur für Gruppen bei mehrtägigem Aufenthalt",
+    "otherServicesTitle": "Weitere Leistungen",
+    "breakfast": "Frühstück",
+    "halfBoard": "Halbpension",
+    "fullBoard": "Vollpension",
+    "transportTitle": "Transport",
+    "transportDescription": "VW Transporter, max. 8 Personen",
+    "laundryTitle": "Wäscheservice",
+    "laundryDescription": "Max. 9 kg pro Waschgang",
+    "tvTitle": "TV-Verleih",
+    "tvDescription": "Nur für Tourist-Zimmer",
+    "tvPrice": "50 Kč/Tag",
+
+    "chooseRoomTitle": "Zimmer auswählen",
+    "peopleLabel": "Anzahl der Betten oder Personen",
+    "stayLabel": "Aufenthaltsdauer",
+    "daysLabel": "Anzahl der Tage",
+    "groundFloor": "Erdgeschoss – 28 Betten, Gemeinschaftsraum und Küche, barrierefreier Zugang",
+    "firstFloor": "Erster Stock – 27 Betten",
+    "daysText": "Tag",
+    "moreDaysText": "oder mehr Tage",
+    "bedroom": "Bett",
+    "moreBedroom": "Betten",
+    "people": "Personen",
+    "oneDay": "1 Tag",
+    "twoOrMoreDays": "2 oder mehr Tage",
+    "pricePerDayShortTerm": "Preis pro Tag (1–6 Tage)",
+    "pricePerDayMediumTerm": "Preis pro Tag (ab 1 Woche)",
+    "pricePerMonthLongTerm": "Preis pro Monat (ab 1 Monat)",
+    "pricePerDay": "Preis pro Tag",
+    "pricePerMonth": "Preis pro Monat",
+    "pricePerPerson": "Preis pro Person/Tag",
+    "shortTermStay": "Kurzer Aufenthalt",
+    "mediumTermStay": "Mittellanger Aufenthalt",
+    "longTermStay": "Langer Aufenthalt",
+    "groupStay": "Gruppenaufenthalt",
+    "shortTermStayWithDays": "Kurzer Aufenthalt (1–6 Tage)",
+    "mediumTermStayWithDays": "Mittellanger Aufenthalt (ab 1 Woche)",
+    "longTermStayWithDays": "Langer Aufenthalt (ab 1 Monat)",
+    "groupStayWithDays": "Gruppenaufenthalt",
+    "bookNow": "Jetzt buchen",
+
+    "informationNoticeTitle": "Hinweis",
+    "informationNoticeDescription1": "Nach dem tschechischen Gesetz über die Umsatzerfassung ist der Verkäufer verpflichtet, dem Käufer einen Beleg auszustellen. Zugleich ist er verpflichtet, den erhaltenen Umsatz online bei der Steuerverwaltung zu erfassen, bei einer technischen Störung spätestens innerhalb von 48 Stunden",
+    "informationNoticeDescription2": "Die kommunale Beherbergungsabgabe von 40 Kč pro Person/Tag ist im Preis enthalten. Der Betreiber ist nicht umsatzsteuerpflichtig. Die Preisliste gilt ab dem 1.1.2025."
+  },
+  "Services": {
+    "skiAlt": "Skifahrer auf einer Piste im Riesengebirge",
+    "sportsAlt": "Laufbahn im Sportzentrum der Komenský-Schule",
+    "diningRoomAlt": "Speiseraum der Pension mit Tischen",
+    "title": "Leistungen",
+    "mealsTitle": "Verpflegung",
+    "mealsDescription0": "Nur für Gruppen bei mehrtägigem Aufenthalt",
+    "mealsDescription1": "Snacks und Getränke an der Rezeption (18:00–21:00)",
+    "mealsDescription2": "Selbstverpflegung in zwei ausgestatteten Küchen möglich",
+    "mealsDescription3": "Speiseraum mit 35 Plätzen",
+
+    "schoolTitle": "Sportzentrum der Komenský-Schule",
+    "schoolDescription": "Im Sportzentrum der Komenský-Schule, das direkt neben unserer Pension liegt, stehen unseren Gästen zur Verfügung:",
+    "sportsHall": "Sporthalle",
+    "athleticStadium": "Leichtathletikstadion",
+    "multipurposeGym": "Mehrzweckhalle",
+    "multipurposeCourt": "Mehrzweckplätze",
+    "gymnasticHall": "Gymnastikhalle",
+    "beach": "Beachvolleyballplatz",
+    "fitnessGym": "Fitnessraum",
+    "asphaltCircuit": "Asphaltrundkurs",
+    "climbingWall": "Kletterwand",
+    "ski": "Langlaufloipen",
+
+    "skiTitle": "Skigebiete in der Nähe von Trutnov",
+    "skiDescription": "Für Gruppen ab 20 Personen bieten wir einen kostenlosen Skibus in folgende Skigebiete an:",
+    "mladeBuky": "Skipark Mladé Buky (8 km)",
+    "cernaHora": "Skiresort Černá Hora (14 km)",
+    "petrikovice": "Skigebiet Petříkovice (9 km)",
+    "zacler": "Skigebiet Žacléř (15 km)"
+  },
+  "PhotoCredit": {
+    "photo": "Foto",
+    "edited": "zugeschnitten und verkleinert"
+  },
+  "Surroundings": {
+    "title": "Umgebung",
+    "trutnovTitle": "Stadtzentrum von Trutnov",
+    "trutnovDescription": "Nicht weit von der Pension liegt der Platz Krakonošovo náměstí, ringsum von Laubengängen gesäumt, mit dem Rübezahlbrunnen von 1892. Zur Stadt gehört auch eine Drachensage; der steinerne Drache steht im Stadtpark. Ideal für einen Nachmittagsspaziergang oder den Abend nach einem Ausflug.",
+    "krkonoseTitle": "Riesengebirge",
+    "krkonoseDescription": "Das höchste Gebirge Tschechiens liegt fast vor der Haustür. In Janské Lázně (Johannisbad), etwa 15 km mit dem Auto, erwarten Sie die Seilbahn auf den Berg Černá hora und ein Baumwipfelpfad. Von Pec pod Sněžkou, etwa 25 km entfernt, geht es zu Fuß oder mit der Seilbahn auf die Schneekoppe (1.603 m). Im Sommer zum Wandern, im Winter zum Skifahren.",
+    "adrspachTitle": "Adersbach-Weckelsdorfer Felsen",
+    "adrspachDescription": "Ein Labyrinth aus Sandsteintürmen, engen Schluchten und Wasserfällen, etwa 21 km von Trutnov und rund eine halbe Stunde mit dem Auto entfernt. Auch mit dem Zug erreichbar, die Haltestelle liegt nahe am Eingang. Wir empfehlen, Eintrittskarten und Parkplatz vorab online zu kaufen.",
+    "kuksTitle": "Hospital Kuks",
+    "kuksDescription": "Die Barockanlage, erbaut für Graf Franz Anton von Sporck, ist berühmt für die Statuen der Tugenden und Laster von Matthias Bernhard Braun. Innen sehen Sie die historische Apotheke, hinter dem Gebäude den Kräutergarten. Im nahen Wald liegt Brauns Bethlehem mit direkt in den Fels gehauenen Skulpturen. Etwa 25 km mit dem Auto.",
+    "zooTitle": "Safari Park Dvůr Králové",
+    "zooDescription": "Der einzige Ort in Tschechien, an dem Sie mit dem eigenen Auto zwischen afrikanischen Tieren hindurchfahren können. Der Park ist für seine Nashorn- und Giraffenzucht bekannt, und einen großen Teil können Sie auch zu Fuß erkunden. Ein toller Tagesausflug mit Kindern, etwa 20 km von Trutnov. Die Autosafari ist saisonal, prüfen Sie daher vorab die Öffnungszeiten.",
+    "dolceTitle": "Teich Dolce",
+    "dolceDescription": "Ein beliebter Badeort im Sommer, etwa 5 km von Trutnov. Kinder freuen sich über den flachen Einstieg ins Wasser und die Rutsche, außerdem gibt es Bootsverleih, Minigolf und Beachvolleyball. In der Saison ist auch ein Imbiss geöffnet."
+  },
+  "Gallery": {
+    "openPhoto": "Foto öffnen",
+    "title": "Galerie",
+    "rooms": "Zimmer",
+    "kitchen": "Küche",
+    "exterior": "Außenbereich",
+    "bathrooms": "Bäder und WC",
+    "roomAlt": "{beds}-Bett-Zimmer",
+    "lowerKitchenAlt": "Küche mit Spüle und Kühlschrank",
+    "upperKitchenAlt": "Küche mit Esstisch",
+    "frontAlt": "Eingang der Pension",
+    "buildingAlt": "Gebäude der Pension",
+    "gardenAlt": "Garten mit Bänken",
+    "gateAlt": "Gartentor mit dem Schild der Pension",
+    "close": "Schließen",
+    "previous": "Vorheriges Foto",
+    "next": "Nächstes Foto"
+  },
+  "Contact": {
+    "title": "Kontaktieren Sie uns",
+    "contactInfo": "Kontakt",
+    "emails": "E-Mail",
+    "formTitle": "Schreiben Sie uns eine Nachricht",
+    "nameLabel": "Vor- und Nachname",
+    "namePlaceholder": "Ihr Vor- und Nachname...",
+    "emailLabel": "E-Mail",
+    "emailPlaceholder": "Ihre E-Mail-Adresse...",
+    "messageLabel": "Nachricht",
+    "messagePlaceholder": "Ihre Nachricht...",
+    "calculatePrice": "Preis berechnen",
+    "send": "Senden",
+    "bookingHint": "Zimmer buchen Sie telefonisch oder per E-Mail.",
+    "call": "Anrufen",
+    "writeEmail": "E-Mail schreiben",
+
+    "location": "541 01 - Trutnov, Žižkova 504",
+    "telephone": "Tel.: (+420) 731 415 455",
+    "primaryEmail": "ubytovani@penziontrutnov.cz"
+  },
+  "NotFound": {
+    "title": "Seite nicht gefunden",
+    "text": "Diese Seite existiert nicht oder wurde verschoben.",
+    "home": "Zur Startseite",
+    "contact": "Kontakt"
+  },
+  "Success": {
+    "success": "Erfolg!",
+    "text": "Die E-Mail wurde gesendet"
+  }
+}
