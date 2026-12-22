@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useLayoutEffect } from "react";
 import { Moon, Sun } from "lucide-react";
-import { applyTheme, onSystemThemeChange, toggleTheme } from "@/utils/theme";
+import { applyTheme, toggleTheme } from "@/utils/theme";
 
 const useBrowserLayoutEffect =
   typeof window === "undefined" ? useEffect : useLayoutEffect;
@@ -9,7 +9,6 @@ const useBrowserLayoutEffect =
 const ThemeToggle = ({ label }) => {
   // Changing the language renders <html> again without the "dark" class
   useBrowserLayoutEffect(applyTheme, []);
-  useEffect(() => onSystemThemeChange(applyTheme), []);
 
   return (
     <button
