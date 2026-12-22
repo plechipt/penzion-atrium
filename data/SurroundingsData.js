@@ -8,6 +8,7 @@ import {
   ZooImage,
   DolceImage,
 } from "@/public/images/getImages";
+import PhotoCredits from "@/data/PhotoCredits";
 
 const SurrondingsData = () => {
   const tSurr = useTranslations("Surroundings");
@@ -18,6 +19,8 @@ const SurrondingsData = () => {
       heading: tSurr("trutnovTitle"),
       text: tSurr("trutnovDescription"),
       large_img: TrutnovCentrumImage,
+      credit: PhotoCredits.trutnov,
+      imgPosition: "object-top",
       reverse: false,
       link: "https://www.ictrutnov.cz/je-na-draka",
     },
@@ -32,6 +35,7 @@ const SurrondingsData = () => {
       heading: tSurr("adrspachTitle"),
       text: tSurr("adrspachDescription"),
       large_img: AdrspachImage,
+      credit: PhotoCredits.adrspach,
       reverse: false,
       link: "https://www.adrspasskeskaly.cz",
     },
@@ -39,6 +43,7 @@ const SurrondingsData = () => {
       heading: tSurr("kuksTitle"),
       text: tSurr("kuksDescription"),
       large_img: KuksImage,
+      credit: PhotoCredits.kuks,
       reverse: true,
       link: "https://www.hospital-kuks.cz",
     },
@@ -46,6 +51,7 @@ const SurrondingsData = () => {
       heading: tSurr("zooTitle"),
       text: tSurr("zooDescription"),
       large_img: ZooImage,
+      credit: PhotoCredits.zoo,
       reverse: false,
       link: "https://safaripark.cz",
     },

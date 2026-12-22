@@ -15,6 +15,8 @@ const Surroundings = () => {
           heading={item.heading}
           text={item.text}
           large_img={item.large_img.src}
+          credit={item.credit}
+          imgPosition={item.imgPosition}
           reverse={item.reverse}
           link={item.link}
         />

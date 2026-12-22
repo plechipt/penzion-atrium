@@ -161,6 +161,10 @@
     "petrikovice": "Ski area Petříkovice (9 km)",
     "zacler": "Ski area Žacléř (15 km)"
   },
+  "PhotoCredit": {
+    "photo": "Photo",
+    "edited": "cropped and resized"
+  },
   "Surroundings": {
     "title": "Surroundings",
     "trutnovTitle": "Trutnov town centre",
