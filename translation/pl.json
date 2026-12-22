@@ -50,7 +50,8 @@
     "contact": "Kontakt",
     "bookNow": "Zarezerwuj",
     "openMenu": "Otwórz menu",
-    "closeMenu": "Zamknij menu"
+    "closeMenu": "Zamknij menu",
+    "toggleTheme": "Przełącz tryb jasny i ciemny"
   },
   "Home": {
     "commonRoomAlt": "Świetlica z telewizorem i stołami",

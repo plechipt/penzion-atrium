@@ -9,7 +9,7 @@ const HamburgerMenu = ({ isMenuOpen, setIsMenuOpen, label }) => {
     <div className="lg:hidden relative">
       <button
         type="button"
-        className="block p-1.5 -m-1.5 text-neutral-700"
+        className="block p-1.5 -m-1.5 text-neutral-700 dark:text-neutral-300"
         onClick={toggleMenu}
         aria-label={label}
         aria-expanded={isMenuOpen}

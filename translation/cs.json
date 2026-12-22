@@ -50,7 +50,8 @@
     "contact": "Kontakt",
     "bookNow": "Rezervovat",
     "openMenu": "Otevřít menu",
-    "closeMenu": "Zavřít menu"
+    "closeMenu": "Zavřít menu",
+    "toggleTheme": "Přepnout světlý a tmavý režim"
   },
   "Home": {
     "commonRoomAlt": "Společenská místnost s televizí a stoly",

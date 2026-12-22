@@ -2,6 +2,7 @@ import { useTranslations } from "next-intl";
 
 import BookNow from "./BookNow";
 import LanguageSwitcher from "./LanguageSwitcher";
+import ThemeToggle from "@/components/Other/ThemeToggle";
 
 // Desktop
 import DesktopLinks from "./Desktop/DesktopLinks";
@@ -28,6 +29,7 @@ const Navbar = () => {
           bookNow: tNavbar("bookNow"),
           openMenu: tNavbar("openMenu"),
           closeMenu: tNavbar("closeMenu"),
+          toggleTheme: tNavbar("toggleTheme"),
         }}
       />
 
@@ -46,9 +48,11 @@ const Navbar = () => {
           }}
         />
 
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-2 xl:gap-4">
+          <ThemeToggle label={tNavbar("toggleTheme")} />
+
           {/* Language Dropdown */}
-          <LanguageSwitcher triggerClassName="w-[101px] border-0 border-transparent bg-neutral-50 rounded-lg" />
+          <LanguageSwitcher triggerClassName="w-[101px] border-0 border-transparent bg-neutral-50 dark:bg-gray-800 rounded-lg" />
 
           {/* Button */}
           <BookNow

@@ -9,7 +9,7 @@ const SportsText = () => {
       <h2 className="text-2xl font-bold mb-2 text-center md:text-start">
         {tServices("schoolTitle")}
       </h2>
-      <p className="text-gray-600">{tServices("schoolDescription")}</p>
+      <p className="text-gray-600 dark:text-gray-300">{tServices("schoolDescription")}</p>
 
       <SportsElements />
     </div>

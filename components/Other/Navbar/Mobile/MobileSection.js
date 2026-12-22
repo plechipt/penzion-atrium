@@ -7,6 +7,7 @@ import MobileLinks from "./MobileLinks";
 import HamburgerMenu from "./HamburgerMenu";
 import LanguageSwitcher from "../LanguageSwitcher";
 import IconLanguageSwitcher from "@/components/Other/IconLanguageSwitcher";
+import ThemeToggle from "@/components/Other/ThemeToggle";
 
 import { AnimatePresence, motion } from "framer-motion";
 
@@ -41,7 +42,8 @@ const MobileSection = ({ tNavbar }) => {
       <MainIcon setIsMenuOpen={setIsMenuOpen} label={tNavbar.home} />
 
       {/* Hamburger menu icon for mobile */}
-      <div className="lg:hidden flex items-center gap-4">
+      <div className="lg:hidden flex items-center gap-1 min-[360px]:gap-3">
+        <ThemeToggle label={tNavbar.toggleTheme} />
         {!isMenuOpen && <IconLanguageSwitcher />}
         <HamburgerMenu
           isMenuOpen={isMenuOpen}
@@ -54,7 +56,7 @@ const MobileSection = ({ tNavbar }) => {
       <AnimatePresence mode="wait">
         {isMenuOpen ? (
           <motion.div
-            className={`absolute top-[111px] left-0 w-full h-[calc(100dvh-111px)] overflow-y-auto bg-white z-50 lg:hidden flex flex-col gap-16 items-center justify-center-safe`}
+            className={`absolute top-[111px] left-0 w-full h-[calc(100dvh-111px)] overflow-y-auto bg-white dark:bg-background z-50 lg:hidden flex flex-col gap-16 items-center justify-center-safe`}
             initial={{
               opacity: 0,
             }}
@@ -70,7 +72,7 @@ const MobileSection = ({ tNavbar }) => {
                 {/* Language Dropdown */}
                 <LanguageSwitcher
                   closeMenu={() => setIsMenuOpen(false)}
-                  triggerClassName="mb-4 w-full border-0 border-transparent bg-neutral-50 rounded-lg"
+                  triggerClassName="mb-4 w-full border-0 border-transparent bg-neutral-50 dark:bg-gray-800 rounded-lg"
                 />
 
                 {/* Button 

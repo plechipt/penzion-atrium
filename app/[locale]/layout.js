@@ -14,6 +14,7 @@ import { Providers } from "./providers";
 
 import Navbar from "@/components/Other/Navbar/Navbar";
 import Footer from "@/components/Other/Footer/Footer";
+import ThemeScript from "@/components/Other/ThemeScript";
 
 const urbanist = Urbanist({
   subsets: ["latin"],
@@ -42,7 +43,11 @@ export default async function RootLayout({ children, params }) {
   setRequestLocale(locale);
 
   return (
-    <html lang={locale}>
+    // ThemeScript adds the "dark" class before React starts
+    <html lang={locale} suppressHydrationWarning>
+      <head>
+        <ThemeScript />
+      </head>
       <body className={urbanist.className}>
         <NextIntlClientProvider>
           <Providers>

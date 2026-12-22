@@ -9,7 +9,7 @@ const TableComponent = ({ type, typeOfStay, standard }) => {
   return (
     <div className="md:mb-6 mb-8 w-full w-[55%] justify-center align-center m-auto relative overflow-x-auto shadow-md sm:rounded-lg">
       <table className="w-full text-sm text-left rtl:text-right text-gray-600 dark:text-gray-400">
-        <thead className="text-xs text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
+        <thead className="text-xs text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-200">
           <tr>
             <th scope="col" className="px-3 sm:px-6 md:px-3 xl:px-6 py-3">
               {typeOfStay}
@@ -34,8 +34,8 @@ const TableComponent = ({ type, typeOfStay, standard }) => {
                   ? tAcc("moreBedroom", { count: index + 1 })
                   : tAcc("bedroom")}
               </td>
-              <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4 whitespace-nowrap font-semibold text-neutral-800">{formatPrice(touristPrice)}</td>
-              <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4 whitespace-nowrap font-semibold text-neutral-800">
+              <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4 whitespace-nowrap font-semibold text-neutral-800 dark:text-neutral-100">{formatPrice(touristPrice)}</td>
+              <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4 whitespace-nowrap font-semibold text-neutral-800 dark:text-neutral-100">
                 {standard[index] !== undefined ? formatPrice(standard[index]) : "–"}
               </td>
             </tr>

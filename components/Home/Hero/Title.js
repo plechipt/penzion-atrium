@@ -5,7 +5,7 @@ const Title = () => {
 
   const title = tHome("heroTitle").split(" ");
   const blueFont =
-    "bg-primary-gradient inline-block text-transparent bg-clip-text";
+    "bg-title-gradient inline-block text-transparent bg-clip-text";
 
   return (
     <>
@@ -21,7 +21,7 @@ const Title = () => {
           </span>
         ))}
       </h1>
-      <p className="text-neutral-700 text-base text-center lg:text-start lg:text-xl">
+      <p className="text-neutral-700 dark:text-neutral-300 text-base text-center lg:text-start lg:text-xl">
         {tHome("subtext")}
       </p>
     </>

@@ -6,14 +6,14 @@ const PhotoCredit = ({ author, source, license }) => {
   const t = useTranslations("PhotoCredit");
 
   return (
-    <p className="mt-1 text-xs text-gray-600">
+    <p className="mt-1 text-xs text-gray-600 dark:text-gray-300">
       {t("photo")}:{" "}
       <a
         href={source}
         target="_blank"
         rel="noopener noreferrer"
         title={`${license}, ${t("edited")}`}
-        className="underline hover:text-gray-800"
+        className="underline hover:text-gray-800 dark:hover:text-gray-100"
       >
         {author}
       </a>
