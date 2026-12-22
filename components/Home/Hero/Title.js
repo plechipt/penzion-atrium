@@ -1,5 +1,4 @@
 import { useTranslations } from "next-intl";
-import { MotionH1, MotionP } from "@/components/Other/MotionComponents";
 
 const Title = () => {
   const tHome = useTranslations("Home");
@@ -10,12 +9,7 @@ const Title = () => {
 
   return (
     <>
-      <MotionH1
-        className="lg:text-5xl text-center text-4xl lg:text-start font-bold text-balance mt-5 lg:mt-0"
-        initial={{ opacity: 0, y: -20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.25 }}
-      >
+      <h1 className="lg:text-5xl text-center text-4xl lg:text-start font-bold text-balance mt-5 lg:mt-0">
         {title.map((word, index) => (
           <span
             key={index}
@@ -26,15 +20,10 @@ const Title = () => {
             {word}{" "}
           </span>
         ))}
-      </MotionH1>
-      <MotionP
-        className="text-neutral-700 text-base text-center lg:text-start lg:text-xl font-light"
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.5 }}
-      >
+      </h1>
+      <p className="text-neutral-700 text-base text-center lg:text-start lg:text-xl font-light">
         {tHome("subtext")}
-      </MotionP>
+      </p>
     </>
   );
 };
