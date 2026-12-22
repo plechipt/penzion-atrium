@@ -50,7 +50,7 @@ const ImageModal = ({
       <button
         type="button"
         aria-label={tGallery("close")}
-        className="absolute z-10 top-10 right-10 text-5xl text-white opacity-60 hover:opacity-100 focus-visible:opacity-100"
+        className="absolute z-10 top-5 right-5 sm:top-10 sm:right-10 text-5xl text-white opacity-60 hover:opacity-100 focus-visible:opacity-100"
         onClick={() => dialogRef.current.close()}
       >
         <FontAwesomeIcon icon={faCircleXmark} className="block" />

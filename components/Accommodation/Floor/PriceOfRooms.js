@@ -5,7 +5,7 @@ const PriceOfRooms = ({ stayType, touristPrice, standardPrice, pricePer }) => {
 
   return (
     <div className="flex flex-col gap-8 items-center">
-      <div className="flex justify-center gap-28">
+      <div className="flex justify-center gap-12 xl:gap-28">
         <div className="flex flex-col gap-4">
           <p className="text-indigo-900 text-3xl font-bold ">
             {touristPrice} Kč

@@ -13,7 +13,7 @@ const Emails = () => {
         <SMSIcon className="w-5 h-5 text-[#fff]" />
         <a
           href={emailHref}
-          className="text-white text-base font-normal leading-relaxed hover:underline"
+          className="text-white text-base font-normal leading-relaxed hover:underline inline-block py-2 -my-2"
         >
           {tContact("primaryEmail")}
         </a>

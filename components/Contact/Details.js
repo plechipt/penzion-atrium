@@ -23,7 +23,7 @@ const ContactDetails = () => {
             <PhoneIcon className="w-5 h-5 text-[#253871]" />
             <a
               href={phoneHref}
-              className="text-neutral-500 text-base font-normal leading-relaxed hover:underline"
+              className="text-neutral-500 text-base font-normal leading-relaxed hover:underline inline-block py-2 -my-2"
             >
               {tContact("telephone")}
             </a>
@@ -38,7 +38,7 @@ const ContactDetails = () => {
             <SMSIcon className="w-5 h-5 text-[#253871]" />
             <a
               href={emailHref}
-              className="text-neutral-500 text-base font-normal leading-relaxed hover:underline"
+              className="text-neutral-500 text-base font-normal leading-relaxed hover:underline inline-block py-2 -my-2"
             >
               {tContact("primaryEmail")}
             </a>

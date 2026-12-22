@@ -36,7 +36,7 @@ const ResponsiveFloor = () => {
   );
 
   return (
-    <div id="choose-room" className="block lg:hidden mb-4 mx-4">
+    <div id="choose-room" className="block lg:hidden mb-4 mx-4 md:mx-8">
       {/* Heading and Subtext */}
       <div className="mb-4">
         <h2 className="text-2xl text-center font-bold mb-6 mt-4">

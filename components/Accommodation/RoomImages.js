@@ -54,7 +54,7 @@ const RoomImages = ({ numberOfPeople, divClass }) => {
         type="button"
         aria-label={tGallery("previous")}
         onClick={prevSlide}
-        className="group-hover:block absolute top-[50%] -translate-x-0 translate-y-[-50%] left-0 text-2xl rounded-full p-0 text-white cursor-pointer"
+        className="group-hover:block absolute top-[50%] -translate-x-0 translate-y-[-50%] left-0 text-2xl rounded-full p-2 text-white cursor-pointer"
       >
         <BsChevronCompactLeft size={30} />
       </button>
@@ -63,7 +63,7 @@ const RoomImages = ({ numberOfPeople, divClass }) => {
         type="button"
         aria-label={tGallery("next")}
         onClick={nextSlide}
-        className="group-hover:block absolute top-[50%] -translate-x-0 translate-y-[-50%] right-0 text-2xl rounded-full p-0 text-white cursor-pointer"
+        className="group-hover:block absolute top-[50%] -translate-x-0 translate-y-[-50%] right-0 text-2xl rounded-full p-2 text-white cursor-pointer"
       >
         <BsChevronCompactRight size={30} />
       </button>

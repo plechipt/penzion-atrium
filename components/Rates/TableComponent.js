@@ -10,13 +10,13 @@ const TableComponent = ({ type, typeOfStay, standard }) => {
       <table className="w-full text-sm text-left rtl:text-right text-gray-500 dark:text-gray-400">
         <thead className="text-xs text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
           <tr>
-            <th scope="col" className="px-6 py-3">
+            <th scope="col" className="px-3 sm:px-6 md:px-3 xl:px-6 py-3">
               {typeOfStay}
             </th>
-            <th scope="col" className="px-6 py-3">
+            <th scope="col" className="px-3 sm:px-6 md:px-3 xl:px-6 py-3">
               <Link href="/accommodation">{tGeneral("tourist")}</Link>
             </th>
-            <th scope="col" className="px-6 py-3">
+            <th scope="col" className="px-3 sm:px-6 md:px-3 xl:px-6 py-3">
               <Link href="/accommodation">STANDARD</Link>
             </th>
           </tr>
@@ -27,13 +27,13 @@ const TableComponent = ({ type, typeOfStay, standard }) => {
               key={index}
               className="odd:bg-white odd:dark:bg-gray-900 even:bg-gray-50 even:dark:bg-gray-800 border-b dark:border-gray-700"
             >
-              <td className="px-6 py-4">
+              <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4">
                 {index + 1}{" "}
                 {index !== 0 ? tAcc("moreBedroom") : tAcc("bedroom")}
               </td>
-              <td className="px-6 py-4">{touristPrice} Kč</td>
+              <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4 whitespace-nowrap">{touristPrice} Kč</td>
               {standard[index] !== undefined ? (
-                <td className="px-6 py-4">{standard[index]} Kč</td>
+                <td className="px-3 sm:px-6 md:px-3 xl:px-6 py-4 whitespace-nowrap">{standard[index]} Kč</td>
               ) : null}
             </tr>
           ))}

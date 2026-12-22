@@ -11,7 +11,7 @@ const Title = () => {
   return (
     <>
       <MotionH2
-        className="lg:text-5xl text-center text-4xl lg:text-start font-bold mt-5 lg:mt-0"
+        className="lg:text-5xl text-center text-4xl lg:text-start font-bold text-balance mt-5 lg:mt-0"
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.25 }}

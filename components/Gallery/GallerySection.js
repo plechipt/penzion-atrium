@@ -5,9 +5,7 @@ const GallerySection = ({ title, images }) => (
     <h2 className="sm:text-start text-center text-3xl font-bold mb-4">
       {title}
     </h2>
-    <div className="flex flex-wrap gap-4">
-      <ImageGallery galleryImages={images} />
-    </div>
+    <ImageGallery galleryImages={images} />
   </div>
 );
 

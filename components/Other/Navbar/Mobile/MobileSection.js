@@ -6,6 +6,7 @@ import MainIcon from "../MainIcon";
 import MobileLinks from "./MobileLinks";
 import HamburgerMenu from "./HamburgerMenu";
 import LanguageSwitcher from "../LanguageSwitcher";
+import IconLanguageSwitcher from "@/components/Other/IconLanguageSwitcher";
 
 import { AnimatePresence, motion } from "framer-motion";
 
@@ -40,11 +41,14 @@ const MobileSection = ({ tNavbar }) => {
       <MainIcon setIsMenuOpen={setIsMenuOpen} label={tNavbar.home} />
 
       {/* Hamburger menu icon for mobile */}
-      <HamburgerMenu
-        isMenuOpen={isMenuOpen}
-        setIsMenuOpen={setIsMenuOpen}
-        label={isMenuOpen ? tNavbar.closeMenu : tNavbar.openMenu}
-      />
+      <div className="lg:hidden flex items-center gap-4">
+        {!isMenuOpen && <IconLanguageSwitcher />}
+        <HamburgerMenu
+          isMenuOpen={isMenuOpen}
+          setIsMenuOpen={setIsMenuOpen}
+          label={isMenuOpen ? tNavbar.closeMenu : tNavbar.openMenu}
+        />
+      </div>
 
       {/* Mobile Menu */}
       <AnimatePresence mode="wait">

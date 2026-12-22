@@ -6,7 +6,6 @@ import { Urbanist } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
-import IconLanguageSwitcher from "@/components/Other/IconLanguageSwitcher";
 
 import { routing } from "@/routing";
 import { Providers } from "./providers";
@@ -41,7 +40,6 @@ export default async function RootLayout({ children, params }) {
           <Providers>
             <Navbar />
             {children}
-            <IconLanguageSwitcher />
             <Footer />
           </Providers>
         </NextIntlClientProvider>

@@ -19,7 +19,7 @@ const MobileLinks = ({ tNavbar, setIsMenuOpen }) => {
   const activeLinkClass = "text-xl font-bold text-indigo-900";
 
   return (
-    <nav className="gap-6 flex flex-col">
+    <nav className="gap-2 flex flex-col [&>a]:py-2">
       <Link
         className={pathname === "/" ? activeLinkClass : notActiveLinkClass}
         href="/"

@@ -43,22 +43,22 @@ const ImageGallery = ({ galleryImages }) => {
         />
       )}
 
-      <div className="flex flex-wrap gap-2.5  items-center sm:justify-start  justify-center max-w-full mx-auto">
+      <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-2.5">
         {galleryImages &&
           galleryImages.map((slide) => (
             <button
               type="button"
-              className="sm:w-[265px] cursor-pointer"
+              className="cursor-pointer"
               key={slide.index}
               onClick={() => handleOpenModal(slide.index)}
             >
               <Image
                 height={310}
                 width={573}
-                sizes="(min-width: 640px) 265px, 100vw"
+                sizes="(min-width: 1280px) 25vw, (min-width: 768px) 33vw, 50vw"
                 src={slide.src}
                 alt={slide.alt}
-                className="w-[573px] h-[150px] object-cover  transition-transform duration-200 hover:scale-105"
+                className="w-full aspect-[4/3] md:aspect-video object-cover transition-transform duration-200 hover:scale-105"
               />
             </button>
           ))}
