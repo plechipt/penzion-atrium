@@ -16,7 +16,8 @@ const ImageGrid = () => {
             <ImageEffect
               img={item.image.src}
               imgAlt={item.alt}
-              sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+              sizes="(min-width: 640px) 800px, 100vw"
+              quality={90}
               divClass={"relative w-full h-full"}
               imgClass={"rounded-xl object-cover w-full h-full rounded"}
               iconClass={"w-9 h-9 sm:w-10 sm:h-10"}

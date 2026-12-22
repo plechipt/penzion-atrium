@@ -10,6 +10,7 @@ const ImageEffect = ({
   iconClass,
   iconDivClass,
   sizes = "100vw",
+  quality = 75,
 }) => {
   const tGallery = useTranslations("Gallery");
 
@@ -19,6 +20,7 @@ const ImageEffect = ({
         width="0"
         height="0"
         sizes={sizes}
+        quality={quality}
         src={img}
         alt={imgAlt}
         className={imgClass}
