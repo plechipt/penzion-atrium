@@ -1,4 +1,35 @@
 {
+  "Metadata": {
+    "shareImageAlt": "Budova Penzionu Atrium v Trutnově",
+    "home": {
+      "title": "Penzion Atrium Trutnov – ubytování v Trutnově",
+      "description": "Výhodné a cenově dostupné ubytování v blízkosti historického centra Trutnova. Parkování a Wi-Fi zdarma, zahrada a slevy pro skupiny."
+    },
+    "rates": {
+      "title": "Ceník ubytování",
+      "description": "Ceny krátkodobého, střednědobého, dlouhodobého i skupinového pobytu v Penzionu Atrium v Trutnově."
+    },
+    "accommodation": {
+      "title": "Pokoje a kalkulačka ceny",
+      "description": "Pokoje Turist a Standard v Penzionu Atrium. Vyberte počet lůžek a délku pobytu a zjistěte cenu ubytování v Trutnově."
+    },
+    "services": {
+      "title": "Služby a stravování",
+      "description": "Stravování pro skupiny, vybavené kuchyňky, sportovní areál v sousedství a lyžařská střediska v okolí Trutnova."
+    },
+    "surroundings": {
+      "title": "Výlety v okolí Trutnova",
+      "description": "Tipy na výlety z Penzionu Atrium: Krkonoše, Adršpašsko-teplické skály, Kuks, Safari Park Dvůr Králové a rybník Dolce."
+    },
+    "gallery": {
+      "title": "Fotogalerie",
+      "description": "Prohlédněte si pokoje, kuchyňky, sociální zařízení a okolí Penzionu Atrium v Trutnově."
+    },
+    "contact": {
+      "title": "Kontakt a rezervace",
+      "description": "Rezervujte si pokoj v Penzionu Atrium, Žižkova 504, Trutnov. Telefon (+420) 731 415 455, ubytovani@penziontrutnov.cz."
+    }
+  },
   "General": {
     "tourist": "Turist",
     "contactInfo": "Kontakt",
@@ -17,11 +48,18 @@
     "surroundings": "Okolí",
     "gallery": "Galerie",
     "contact": "Kontakt",
-    "bookNow": "Rezervovat"
+    "bookNow": "Rezervovat",
+    "openMenu": "Otevřít menu",
+    "closeMenu": "Zavřít menu",
+    "toggleTheme": "Přepnout světlý a tmavý režim"
   },
   "Home": {
+    "commonRoomAlt": "Společenská místnost s televizí a stoly",
+    "gardenAlt": "Zahrada s ohništěm a lavičkami",
+    "kitchenAlt": "Kuchyňka s jídelním stolem",
+    "barAlt": "Posezení s barem",
     "heroTitle": "Objevte krásu Trutnova  a okolí",
-    "subtext": "Náš penzion poskytuje výhodné a cenově dostupné ubytování v blízkosti historického centra Trutnova. Zajišťujeme pohodlí a snadný přístup ke všem zajímavostem, které město nabízí.",
+    "subtext": "Užijte si pohodlné ubytování za příznivou cenu nedaleko historického centra Trutnova. Náš penzion je ideálním výchozím bodem pro poznávání města, výlety do přírody i odpočinek po dni plném zážitků.",
     "checkInTitle": "Příjezd:",
     "checkInPlaceholder": "Datum příjezdu",
     "checkOutTitle": "Odjezd:",
@@ -31,7 +69,7 @@
     "amenitiesTitle": "Výhody",
     "wifi": "Zdarma Wi-Fi",
     "garden": "Zahrada s dětským hřištěm",
-    "beds": "Ubytování od 200 Kč za noc",
+    "beds": "Ubytování od 200 Kč za noc",
     "parking": "Zdarma parkování",
     "wheelchair": "Bezbariérový přístup",
     "bus": "Blízko autobusového a vlakového nádraží",
@@ -40,22 +78,22 @@
   },
   "Rates": {
     "title": "Ceník",
-    "buttonExplanation": "Vysvětlení typy pokojů",
+    "buttonExplanation": "Vysvětlení typů pokojů",
     "close": "Zavřít",
-    "shared": "Sdílený",
-    "private": "Soukromý",
+    "sharedFeminine": "Sdílená",
+    "sharedNeuter": "Sdílené",
+    "privateFeminine": "Soukromá",
+    "privateNeuter": "Soukromé",
     "tourist": "Turist",
     "bathroom": "Koupelna",
     "fridge": "Lednice"
   },
   "Accommodation": {
     "title": "Ubytování",
-    "roomTypeTitle": "Typ Pokoje",
+    "roomTypeTitle": "Typ pokoje",
     "mealTitle": "Stravování",
     "mealDescription": "Pouze pro skupiny při vícedenním pobytu",
     "otherServicesTitle": "Další služby",
-    "shared": "Sdílený",
-    "private": "Soukromý",
     "breakfast": "Snídaně",
     "halfBoard": "Polopenze",
     "fullBoard": "Plná penze",
@@ -68,8 +106,11 @@
     "tvPrice": "50 Kč/den",
 
     "chooseRoomTitle": "Vybrat pokoj",
-    "groundFloor": "přízemí - 28 lůžek, klubovna a kuchyňka - bezbariérový přístup",
-    "firstFloor": "první patro - 27 lůžek",
+    "peopleLabel": "Počet lůžek nebo osob",
+    "stayLabel": "Délka pobytu",
+    "daysLabel": "Počet dní",
+    "groundFloor": "Přízemí – 28 lůžek, klubovna a kuchyňka, bezbariérový přístup",
+    "firstFloor": "První patro – 27 lůžek",
     "daysText": "den",
     "moreDaysText": "a více dnů",
     "bedroom": "lůžkový pokoj",
@@ -95,9 +136,12 @@
 
     "informationNoticeTitle": "Oznámení",
     "informationNoticeDescription1": "Podle zákona o evidenci tržeb je prodávající povinen vystavit kupujícímu účtenku. Zároveň je povinen zaevidovat přijatou tržbu u správce daně online; v případě technického výpadku pak nejpozději do 48 hodin",
-    "informationNoticeDescription2": "V ceně pobytu je započten obecní poplatek z ubytovaní ve výši 40Kč osoba/den. Provozovatel není plátce DPH. Ceník je platný od 1.1. 2025."
+    "informationNoticeDescription2": "V ceně pobytu je započten obecní poplatek z ubytování ve výši 40 Kč osoba/den. Provozovatel není plátce DPH. Ceník je platný od 1.1. 2025."
   },
   "Services": {
+    "skiAlt": "Lyžaři na sjezdovce v Krkonoších",
+    "sportsAlt": "Atletická dráha ve sportovním areálu ZŠ Komenského",
+    "diningRoomAlt": "Jídelna penzionu se stoly",
     "title": "Služby",
     "mealsTitle": "Stravování",
     "mealsDescription0": "Pouze pro skupiny při vícedenním pobytu",
@@ -125,26 +169,42 @@
     "petrikovice": "Ski area Petříkovice (9 km)",
     "zacler": "Ski area Žacléř (15 km)"
   },
+  "PhotoCredit": {
+    "photo": "Foto",
+    "edited": "oříznuto a zmenšeno"
+  },
   "Surroundings": {
     "title": "Okolí",
-    "trutnovTitle": "Centrum města Trutnov",
-    "trutnovDescription": "Trutnov, obklopený Krkonošemi, je město plné historie a přírody. Objevte jeho historická místa, užijte si místní festivaly a využijte ho jako základnu pro venkovní dobrodružství. Snadné dopravní možnosti usnadňují objevování okolní oblasti.",
-    "krkonoseTitle": "Krkonošský národní park",
-    "krkonoseDescription": "Národní park Krkonoše, nacházející se poblíž Trutnova, je přírodním rájem. Prozkoumejte jeho nedotčené krajiny, vychutnejte si procházky hustými lesy a obdivujte jedinečnou faunu. S Trutnovem jako výchozím bodem je přístup do tohoto národního parku snadný, nabízí nekonečné možnosti pro milovníky přírody.",
+    "trutnovTitle": "Centrum Trutnova",
+    "trutnovDescription": "Kousek od penzionu najdete Krakonošovo náměstí s podloubím po celém obvodu a Krakonošovou kašnou z roku 1892. Ke městu patří i pověst o drakovi, jehož kamenná socha stojí v městském parku. Ideální na odpolední procházku nebo večer po výletě.",
+    "krkonoseTitle": "Krkonoše",
+    "krkonoseDescription": "Nejvyšší české hory máte skoro za humny. Do Janských Lázní je to autem asi 15 km a čeká tam lanovka na Černou horu i Stezka korunami stromů. Z Pece pod Sněžkou, vzdálené asi 25 km, se vydáte pěšky nebo lanovkou na Sněžku (1 603 m). V létě za turistikou, v zimě na lyže.",
     "adrspachTitle": "Adršpašsko-teplické skály",
-    "adrspachDescription": "Tyto jedinečné pískovcové skalní formace se nacházejí jen krátkou cestou od Trutnova. Nabízejí fantastický zážitek z pěších výletů s dramatickými krajinami. Zahrňte informace o nejlepších turistických trasách a vstupném",
-    "kuksTitle": "Kuks",
-    "kuksDescription": "Kuks je známý svým historickým barokním nemocničním komplexem založeným hrabětem Františkem Antonínem Šporkem. Přiblížte historii nemocnice, její úchvatné sochy od Matyáše Brauna a případné prohlídky.",
-    "zooTitle": "ZOO Dvůr Králové",
-    "zooDescription": "ZOO Dvůr Králové je známá zoologická zahrada nacházející se poblíž Trutnova, Česká republika. Je jednou z největších a nejuznávanějších zoo v Evropě, známou svými úsilími o ochranu a programy chovu ohrožených druhů. Návštěvníci mohou prozkoumat různé biotopy a vidět širokou škálu zvířat, včetně slonů, nosorožců, žiraf a velkých koček. Posláním zoo je podporovat ochranu divoké přírody a vzdělávat návštěvníky o důležitosti ochrany ohrožených druhů.",
+    "adrspachDescription": "Bludiště pískovcových věží, úzkých soutěsek a vodopádů leží asi 21 km od Trutnova, autem zhruba půl hodiny. Dostanete se sem i vlakem, zastávka je kousek od vstupu. Vstupenky i parkování doporučujeme koupit předem online.",
+    "kuksTitle": "Hospitál Kuks",
+    "kuksDescription": "Barokní areál, který nechal postavit hrabě František Antonín Špork, proslavily sochy Ctností a Neřestí od Matyáše Bernarda Brauna. Uvnitř si prohlédnete historickou lékárnu, za budovou bylinkovou zahradu. Nedaleko v lese najdete Braunův Betlém, sochy vytesané přímo do skály. Autem asi 25 km.",
+    "zooTitle": "Safari Park Dvůr Králové",
+    "zooDescription": "Jediné místo v Česku, kde můžete projet mezi africkými zvířaty vlastním autem. Park je známý chovem nosorožců a žiraf a velkou část projdete i pěšky. Skvělý celodenní výlet s dětmi, asi 20 km od Trutnova. Safari pro auta je sezónní, otevírací dobu si proto ověřte předem.",
     "dolceTitle": "Rybník Dolce",
-    "dolceDescription": "Rybník Dolce je klidné a malebné místo poblíž Trutnova, Česká republika. Je ideálním místem pro milovníky přírody, kteří si chtějí užít aktivit jako rybaření, plavání a piknikování. Obklopen krásnými lesy je to ideální místo k relaxaci a spojení s přírodou."
+    "dolceDescription": "Oblíbené místo na letní koupání, asi 5 km od Trutnova. Děti ocení pozvolný vstup do vody a skluzavku, ostatní půjčovnu lodiček, minigolf nebo beachvolejbal. V sezóně je tu otevřené i občerstvení."
   },
   "Gallery": {
+    "openPhoto": "Otevřít fotku",
     "title": "Galerie",
     "rooms": "Pokoje",
     "kitchen": "Kuchyň",
-    "exterior": "Exteriér"
+    "exterior": "Exteriér",
+    "bathrooms": "Koupelny a WC",
+    "roomAlt": "{beds}lůžkový pokoj",
+    "lowerKitchenAlt": "Kuchyň s dřezem a lednicí",
+    "upperKitchenAlt": "Kuchyň s jídelním stolem",
+    "frontAlt": "Vchod do penzionu",
+    "buildingAlt": "Budova penzionu",
+    "gardenAlt": "Zahrada s lavičkami",
+    "gateAlt": "Branka s cedulí penzionu",
+    "close": "Zavřít",
+    "previous": "Předchozí fotka",
+    "next": "Další fotka"
   },
   "Contact": {
     "title": "Kontaktujte nás",
@@ -159,10 +219,19 @@
     "messagePlaceholder": "Vaše zpráva...",
     "calculatePrice": "Spočítat cenu",
     "send": "Odeslat",
+    "bookingHint": "Pokoj si rezervujete telefonicky nebo e-mailem.",
+    "call": "Zavolat",
+    "writeEmail": "Napsat e-mail",
 
     "location": "541 01 - Trutnov, Žižkova 504",
     "telephone": "tel.: (+420) 731 415 455",
     "primaryEmail": "ubytovani@penziontrutnov.cz"
+  },
+  "NotFound": {
+    "title": "Stránka nenalezena",
+    "text": "Tato stránka neexistuje nebo byla přesunuta.",
+    "home": "Na úvodní stránku",
+    "contact": "Kontakt"
   },
   "Success": {
     "success": "Úspěch!",

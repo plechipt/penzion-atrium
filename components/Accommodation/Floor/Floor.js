@@ -1,12 +1,16 @@
 "use client";
 import { useState, useContext } from "react";
 import { useTranslations } from "next-intl";
+import { Link } from "@/navigation";
+import { Button } from "@/components/UI/button";
+import { BookNowIcon } from "@/public/vectors/getIcons";
 
 import PriceOfRooms from "./PriceOfRooms";
 import NumberOfPeople from "../NumberOfPeople";
 import DropdownButton from "../DropdownButton";
 import RoomImages from "../RoomImages";
 import AmountOfDays from "../AmountOfDays";
+import { useRoomPrice } from "../useRoomPrice";
 
 import { AppContext } from "@/app/[locale]/providers";
 
@@ -22,26 +26,28 @@ const CustomComponent = () => {
     setPeopleOptions,
   } = useContext(AppContext);
 
-  const [touristPrice, setTouristPrice] = useState(500);
-  const [standardPrice, setStandardPrice] = useState(600);
-
   const [numberOfDays, setNumberOfDays] = useState("1");
   const [daysOptions, setDaysOptions] = useState(["1", "2"]); // 3 and more days
-  const [pricePer, setPricePer] = useState(tAcc("pricePerDayShortTerm"));
+
+  const { touristPrice, standardPrice, pricePer } = useRoomPrice(
+    stayType,
+    numberOfPeople,
+    numberOfDays
+  );
 
   return (
     <div id="choose-room" className="container">
       <div className="w-full hidden lg:block">
         {/* Heading and Subtext */}
-        <div className="mb-4">
+        <div className="mb-6">
           <h2 className="text-2xl font-bold mb-6 mt-4">
             {tAcc("chooseRoomTitle")}
           </h2>
-          <p className="text-gray-500">{tAcc("groundFloor")}</p>
-          <p className="mt-1 text-gray-500">{tAcc("firstFloor")}</p>
+          <p className="text-gray-500 dark:text-gray-400">{tAcc("groundFloor")}</p>
+          <p className="mt-1 text-gray-500 dark:text-gray-400">{tAcc("firstFloor")}</p>
         </div>
 
-        <div className="flex items-center w-full justify-between bg-floor p-6 rounded">
+        <div className="flex items-center w-full justify-between p-6 border rounded-lg shadow">
           {/* If stay type is group disable the image and show amount of days input */}
           {stayType === "group" ? (
             <AmountOfDays
@@ -83,24 +89,25 @@ const CustomComponent = () => {
             pricePer={pricePer}
           />
 
-          {/* Element 6: Dropdown */}
-          <DropdownButton
-            numberOfPeople={numberOfPeople}
-            setNumberOfPeople={setNumberOfPeople}
-            peopleOptions={peopleOptions}
-            setPeopleOptions={setPeopleOptions}
-            stayType={stayType}
-            setStayType={setStayType}
-            setTouristPrice={setTouristPrice}
-            setStandardPrice={setStandardPrice}
-            setPricePer={setPricePer}
-            numberOfDays={numberOfDays}
-            setNumberOfDays={setNumberOfDays}
-            divClass={"flex flex-col gap-y-4 items-center"}
-            buttonClass={
-              "bg-primary-gradient text-base py-3 px-4 gap-2.5 hidden lg:flex items-center justify-center font-bold w-full"
-            }
-          />
+          {/* Element 6: Dropdown and booking button */}
+          <div className="flex flex-col gap-4">
+            <DropdownButton
+              setNumberOfPeople={setNumberOfPeople}
+              setPeopleOptions={setPeopleOptions}
+              stayType={stayType}
+              setStayType={setStayType}
+              setNumberOfDays={setNumberOfDays}
+            />
+            <Button
+              asChild
+              className="bg-primary-gradient text-base py-3 px-4 gap-2.5 font-bold w-full"
+            >
+              <Link href="/contact">
+                <BookNowIcon className="w-4 h-4" />
+                {tAcc("bookNow")}
+              </Link>
+            </Button>
+          </div>
         </div>
       </div>
     </div>

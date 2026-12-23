@@ -160,7 +160,7 @@ const ContactForm = () => {
           <textarea
             value={message}
             onChange={(value) => setMessage(value.target.value)}
-            className="shadow appearance-none border bg-neutral-50 border-slate-200 rounded-lg w-full py-2.5 px-3.5  focus:outline-none focus:shadow-outline resize-none"
+            className="shadow appearance-none border bg-neutral-50 dark:bg-gray-800 border-slate-200 dark:border-gray-600 rounded-lg w-full py-2.5 px-3.5  focus:outline-none focus:shadow-outline resize-none"
             rows={4}
             id="message"
             required
@@ -200,7 +200,7 @@ const ContactForm = () => {
             oneDay: tAcc("oneDay"),
             twoOrMoreDays: tAcc("twoOrMoreDays"),
             bedroom: tAcc("bedroom"),
-            moreBedroom: tAcc("moreBedroom"),
+            moreBedroom: tAcc("moreBedroom", { count: Number(people) }),
             peoplet: tAcc("people"),
           }}
         />

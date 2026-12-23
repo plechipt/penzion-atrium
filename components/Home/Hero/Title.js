@@ -1,21 +1,15 @@
 import { useTranslations } from "next-intl";
-import { MotionH2, MotionP } from "@/components/Other/MotionComponents";
 
 const Title = () => {
   const tHome = useTranslations("Home");
 
   const title = tHome("heroTitle").split(" ");
   const blueFont =
-    "bg-primary-gradient inline-block text-transparent bg-clip-text";
+    "bg-title-gradient inline-block text-transparent bg-clip-text";
 
   return (
     <>
-      <MotionH2
-        className="lg:text-5xl text-center text-4xl lg:text-start font-bold mt-5 lg:mt-0"
-        initial={{ opacity: 0, y: -20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.25 }}
-      >
+      <h1 className="lg:text-5xl text-center text-4xl lg:text-start font-bold text-balance mt-5 lg:mt-0">
         {title.map((word, index) => (
           <span
             key={index}
@@ -26,15 +20,10 @@ const Title = () => {
             {word}{" "}
           </span>
         ))}
-      </MotionH2>
-      <MotionP
-        className="text-neutral-700 text-base text-center lg:text-start lg:text-xl font-light"
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.5 }}
-      >
+      </h1>
+      <p className="text-neutral-700 dark:text-neutral-300 text-base text-center lg:text-start lg:text-xl">
         {tHome("subtext")}
-      </MotionP>
+      </p>
     </>
   );
 };

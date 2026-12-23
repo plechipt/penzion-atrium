@@ -16,7 +16,7 @@ const FormInput = ({
       <input
         value={stateValue}
         onChange={(value) => setStateValue(value.target.value)}
-        className="shadow appearance-none border bg-neutral-50 border-slate-200 rounded-lg w-full py-2.5 px-3.5  focus:outline-none focus:shadow-outline"
+        className="shadow appearance-none border bg-neutral-50 dark:bg-gray-800 border-slate-200 dark:border-gray-600 rounded-lg w-full py-2.5 px-3.5  focus:outline-none focus:shadow-outline"
         id={type}
         required
         type="text"

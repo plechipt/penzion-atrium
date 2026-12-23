@@ -14,11 +14,13 @@ import { Button } from "@/components/UI/button";
 import { Calendar } from "@/components/UI/calendar";
 
 import { format } from "date-fns";
-import { enUS, cs } from "date-fns/locale";
+import { cs, de, enUS, pl } from "date-fns/locale";
+
+const dateLocales = { cs, en: enUS, de, pl };
 
 export function DatePicker({ date, setDate, label, placeholder }) {
   const locale = useLocale();
-  const currentLocale = locale === "cs" ? cs : enUS;
+  const currentLocale = dateLocales[locale];
 
   return (
     <Popover>
@@ -29,13 +31,13 @@ export function DatePicker({ date, setDate, label, placeholder }) {
             type="button"
             variant={"outline"}
             className={cn(
-              "w-full justify-between text-left font-normal border border-neutral-200 bg-neutral-100"
+              "w-full justify-between text-left font-normal border border-neutral-200 dark:border-gray-600 bg-neutral-100 dark:bg-gray-800"
             )}
           >
             {date ? (
               format(date, "PPP", { locale: currentLocale })
             ) : (
-              <span className="text-neutral-700 text-base">{placeholder}</span>
+              <span className="text-neutral-700 dark:text-neutral-300 text-base">{placeholder}</span>
             )}
             <CalendarIcon className="h-4 w-4 text-indigo-800" />
           </Button>

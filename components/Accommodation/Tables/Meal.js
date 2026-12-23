@@ -5,7 +5,7 @@ const Meal = ({ mealText }) => {
 
   return (
     <div className="p-6 w-full">
-      <p className="text-center text-neutral-700 text-base font-normal leading-relaxed">
+      <p className="text-center text-neutral-700 dark:text-neutral-300 text-base font-normal leading-relaxed">
         {mealText}
       </p>
 

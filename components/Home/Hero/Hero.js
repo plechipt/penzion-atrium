@@ -1,11 +1,13 @@
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 import { CardImage } from "@/public/images/getImages";
 
 import Title from "./Title";
 import DatePick from "./DatePick";
-import { MotionDiv } from "@/components/Other/MotionComponents";
 
 const Hero = () => {
+  const tGallery = useTranslations("Gallery");
+
   return (
     <div className="flex flex-col items-center justify-between lg:flex-row container py-6 lg:py-3">
       {/* Left side */}
@@ -15,21 +17,16 @@ const Hero = () => {
       </div>
 
       {/* Right side */}
-      <MotionDiv
-        initial={{ opacity: 0, y: 0 }}
-        animate={{ opacity: 1, y: 0 }}
-        whileInView={{ opacity: 1, scale: 1 }}
-        transition={{ delay: 0.75, ease: "easeInOut" }}
-        viewport={{ amount: 0 }}
-        className="w-full max-w-[609px] p-4"
-      >
+      <div className="w-full max-w-[609px] py-4 lg:pl-4">
         <Image
           src={CardImage}
-          className="mt-4 rounded-2xl h-full w-full "
-          alt="City Image"
+          className="mt-4 rounded-2xl h-full w-full animate-in fade-in duration-700 motion-reduce:animate-none"
+          alt={tGallery("buildingAlt")}
           priority={true}
+          sizes="(min-width: 640px) 593px, calc(100vw - 2rem)"
+          quality={90}
         />
-      </MotionDiv>
+      </div>
     </div>
   );
 };

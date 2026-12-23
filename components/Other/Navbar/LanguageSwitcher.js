@@ -42,7 +42,7 @@ const LanguageSwitcher = ({ closeMenu, triggerClassName }) => {
             key={i}
             value={language.code}
           >
-            <div className="flex items-center font-bold text-neutral-700 gap-2">
+            <div className="flex items-center font-bold text-neutral-700 dark:text-neutral-300 gap-2">
               {language.flag}
               {language.name}
             </div>

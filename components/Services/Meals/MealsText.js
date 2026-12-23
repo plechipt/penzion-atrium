@@ -10,7 +10,7 @@ const MealsText = () => {
       <h2 className="text-2xl font-bold mb-2 text-center md:text-start">
         {tServices("mealsTitle")}
       </h2>
-      <p className="text-gray-600">{tServices("mealsDescription0")}</p>
+      <p className="text-gray-600 dark:text-gray-300">{tServices("mealsDescription0")}</p>
 
       <div className="mt-6 space-y-3 w-full max-w-[200px]">
         {meals.map((meal, i) => (
@@ -29,9 +29,9 @@ const MealsText = () => {
       </div>
 
       <div className="mt-2">
-        <p className="text-gray-600 mb-2">{tServices("mealsDescription1")}</p>
-        <p className="text-gray-600 mb-2">{tServices("mealsDescription2")}</p>
-        <p className="text-gray-600 mb-2">{tServices("mealsDescription3")}</p>
+        <p className="text-gray-600 dark:text-gray-300 mb-2">{tServices("mealsDescription1")}</p>
+        <p className="text-gray-600 dark:text-gray-300 mb-2">{tServices("mealsDescription2")}</p>
+        <p className="text-gray-600 dark:text-gray-300 mb-2">{tServices("mealsDescription3")}</p>
       </div>
     </div>
   );

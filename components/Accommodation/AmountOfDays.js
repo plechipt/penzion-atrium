@@ -10,8 +10,6 @@ const AmountOfDays = ({
   setNumberOfDays,
   daysOptions,
 }) => {
-  console.log(numberOfDays);
-
   const tAcc = useTranslations("Accommodation");
   const daysText =
     numberOfDays === "1" ? tAcc("daysText") : tAcc("moreDaysText");
@@ -24,6 +22,7 @@ const AmountOfDays = ({
       <div className={divClass}>
         {/*<p className="text-2xl font-bold text-indigo-900">{dropdownValue}</p>*/}
         <Dropdown
+          label={tAcc("daysLabel")}
           options={daysOptions}
           value={numberOfDays}
           onChange={(value) => setNumberOfDays(value)}

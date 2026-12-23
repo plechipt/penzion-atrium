@@ -1,7 +1,14 @@
+import { use } from "react";
+import { setRequestLocale } from "next-intl/server";
 import { useTranslations } from "next-intl";
 import Gallery from "@/components/Gallery/Gallery";
+import { pageMetadata } from "@/utils/pageMetadata";
 
-const Page = () => {
+export const generateMetadata = ({ params }) =>
+  pageMetadata(params, "gallery", "/gallery");
+
+const Page = ({ params }) => {
+  setRequestLocale(use(params).locale);
   const tGallery = useTranslations("Gallery");
 
   return (

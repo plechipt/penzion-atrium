@@ -1,3 +1,4 @@
+import { useTranslations } from "next-intl";
 import {
   Room1TImage,
   Room1SImage,
@@ -34,130 +35,114 @@ import {
 } from "@/public/images/getImages";
 
 const GalleryData = () => {
+  const tGallery = useTranslations("Gallery");
+  const tGeneral = useTranslations("General");
+
   const roomImages = [
     {
       src: Room1TImage,
-      alt: "Room1SImage",
+      alt: tGallery("roomAlt", { beds: 1 }) + " – " + tGeneral("tourist"),
       index: 0,
     },
     {
       src: Room1SImage,
-      alt: "Room1TImage",
+      alt: tGallery("roomAlt", { beds: 1 }) + " – " + "Standard",
       index: 1,
     },
     {
       src: Room2TImage,
-      alt: "Room2TImage",
+      alt: tGallery("roomAlt", { beds: 2 }) + " – " + tGeneral("tourist"),
       index: 2,
     },
     {
       src: Room2SImage,
-      alt: "Room2SImage",
+      alt: tGallery("roomAlt", { beds: 2 }) + " – " + "Standard",
       index: 3,
     },
     {
       src: Room3TImage,
-      alt: "Room3TImage",
+      alt: tGallery("roomAlt", { beds: 3 }) + " – " + tGeneral("tourist"),
       index: 4,
     },
     {
       src: Room3TImage2,
-      alt: "Room3TImage2",
+      alt: tGallery("roomAlt", { beds: 3 }),
       index: 5,
     },
     {
       src: Room4TImage,
-      alt: "Room4TImage",
+      alt: tGallery("roomAlt", { beds: 4 }) + " – " + tGeneral("tourist"),
       index: 6,
     },
     {
       src: Room4SImage,
-      alt: "Room4SImage",
+      alt: tGallery("roomAlt", { beds: 4 }) + " – " + "Standard",
       index: 7,
-    },
-    {
-      src: Room5TImage,
-      alt: "Room5TImage",
-      index: 8,
-    },
-    {
-      src: Room6TImage,
-      alt: "Room6TImage",
-      index: 9,
-    },
-    {
-      src: Room7TImage,
-      alt: "Room7TImage",
-      index: 10,
     },
   ];
 
   const kitchenImages = [
     {
       src: BottomKitchenImage,
-      alt: "BottomKitchenImage",
-      index: 11,
+      alt: tGallery("lowerKitchenAlt"),
+      index: 8,
     },
     {
       src: UpperKitchenImage,
-      alt: "UpperKitchenImage",
-      index: 12,
+      alt: tGallery("upperKitchenAlt"),
+      index: 9,
     },
   ];
 
   const outsideImages = [
     {
       src: FrontImage,
-      alt: "FrontImage",
-      index: 13,
+      alt: tGallery("frontAlt"),
+      index: 10,
     },
     {
       src: FrontMainImage,
-      alt: "FrontMainImage",
-      index: 14,
+      alt: tGallery("buildingAlt"),
+      index: 11,
     },
     {
       src: PlaygroundImage,
-      alt: "PlaygroundImage",
-      index: 15,
+      alt: tGallery("gardenAlt"),
+      index: 12,
     },
     {
       src: EntranceImage,
-      alt: "EntranceImage",
-      index: 16,
+      alt: tGallery("gateAlt"),
+      index: 13,
     },
   ];
 
   const toiletImages = [
     {
       src: WC1Image,
-      alt: "WC1Image",
-      index: 17,
+      alt: "WC 1",
+      index: 14,
     },
     {
       src: WC2Image,
-      alt: "WC2Image",
-      index: 18,
+      alt: "WC 2",
+      index: 15,
     },
     {
       src: WC3Image,
-      alt: "WC3Image",
-      index: 19,
+      alt: "WC 3",
+      index: 16,
     },
-    {
-      src: WC4Image,
-      alt: "WC4Image",
-      index: 20,
-    },
+   
     {
       src: WC5Image,
-      alt: "WC5Image",
-      index: 21,
+      alt: "WC 4",
+      index: 17,
     },
     {
       src: WC6Image,
-      alt: "WC6Image",
-      index: 22,
+      alt: "WC 5",
+      index: 18,
     },
   ];
 

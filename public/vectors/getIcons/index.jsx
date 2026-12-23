@@ -58,7 +58,7 @@ export { default as UserIcon } from "@/public/vectors/svg/user.svg";
 export { default as UserIcon2 } from "@/public/vectors/svg/user2.svg";
 
 // Flags
-//export { default as USFlagIcon } from "@/public/vectors/svg/usa_flag.svg";
-//export { default as CzechRIcon } from "@/public/vectors/svg/czech_flag.svg";
-export { default as USFlag } from "@/public/images/vectors/usa_flag.png";
-export { default as CzechFlag } from "@/public/images/vectors/czech_flag.png";
+export { default as USFlag } from "@/public/vectors/svg/flags/usa.svg";
+export { default as CzechFlag } from "@/public/vectors/svg/flags/czech.svg";
+export { default as GermanFlag } from "@/public/vectors/svg/flags/german.svg";
+export { default as PolishFlag } from "@/public/vectors/svg/flags/polish.svg";

@@ -1,11 +1,18 @@
+import { use } from "react";
+import { setRequestLocale } from "next-intl/server";
 import SkiComponent from "@/components/Services/Ski/Ski";
 import Sports from "@/components/Services/Sports/Sports";
 import MealsComponent from "@/components/Services/Meals/Meals";
 import { MotionH1, MotionDiv } from "@/components/Other/MotionComponents";
 
 import { useTranslations } from "next-intl";
+import { pageMetadata } from "@/utils/pageMetadata";
 
-const Page = () => {
+export const generateMetadata = ({ params }) =>
+  pageMetadata(params, "services", "/services");
+
+const Page = ({ params }) => {
+  setRequestLocale(use(params).locale);
   const tServices = useTranslations("Services");
 
   return (

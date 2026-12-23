@@ -10,6 +10,7 @@ import NumberOfPeople from "../NumberOfPeople";
 import DropdownButton from "../DropdownButton";
 import RoomImages from "../RoomImages";
 import AmountOfDays from "../AmountOfDays";
+import { useRoomPrice } from "../useRoomPrice";
 
 import { AppContext } from "@/app/[locale]/providers";
 
@@ -25,25 +26,27 @@ const ResponsiveFloor = () => {
     setPeopleOptions,
   } = useContext(AppContext);
 
-  const [touristPrice, setTouristPrice] = useState(500);
-  const [standardPrice, setStandardPrice] = useState(600);
-
   const [numberOfDays, setNumberOfDays] = useState("1");
   const [daysOptions, setDaysOptions] = useState(["1", "2"]); // 3 and more days
-  const [pricePer, setPricePer] = useState(tAcc("pricePerDayShortTerm"));
+
+  const { touristPrice, standardPrice, pricePer } = useRoomPrice(
+    stayType,
+    numberOfPeople,
+    numberOfDays
+  );
 
   return (
-    <div id="choose-room" className="block lg:hidden mb-4 mx-4">
+    <div id="choose-room" className="block lg:hidden mb-4 mx-4 md:mx-8">
       {/* Heading and Subtext */}
       <div className="mb-4">
         <h2 className="text-2xl text-center font-bold mb-6 mt-4">
           {tAcc("chooseRoomTitle")}
         </h2>
-        <p className="text-gray-500 text-center">{tAcc("groundFloor")}</p>
-        <p className="mt-1 text-gray-500 text-center">{tAcc("firstFloor")}</p>
+        <p className="text-gray-500 dark:text-gray-400 text-center">{tAcc("groundFloor")}</p>
+        <p className="mt-1 text-gray-500 dark:text-gray-400 text-center">{tAcc("firstFloor")}</p>
       </div>
 
-      <div className="mt-10 flex-col items-center bg-floor rounded">
+      <div className="mt-10 flex-col items-center p-4 border rounded-lg shadow">
         <div className="flex justify-between mb-4">
           {/* Element 1 */}
 
@@ -71,18 +74,12 @@ const ResponsiveFloor = () => {
 
         {/* Element 5 */}
         <DropdownButton
-          numberOfPeople={numberOfPeople}
           setNumberOfPeople={setNumberOfPeople}
-          peopleOptions={peopleOptions}
           setPeopleOptions={setPeopleOptions}
           stayType={stayType}
           setStayType={setStayType}
-          setTouristPrice={setTouristPrice}
-          setStandardPrice={setStandardPrice}
-          setPricePer={setPricePer}
-          numberOfDays={numberOfDays}
           setNumberOfDays={setNumberOfDays}
-          divClass={"flex flex-col gap-2 mt-4 w-full"}
+          divClass={"flex flex-col gap-2 my-4 w-full"}
         />
         {stayType !== "group" ? (
           <RoomImages
